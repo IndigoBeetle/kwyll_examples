@@ -1,8 +1,9 @@
-[gd_resource type="Resource" script_class="IB_GT_GameData" load_steps=85 format=3]
+[gd_resource type="Resource" script_class="IB_GT_GameData" load_steps=89 format=3]
 
 [ext_resource type="Script" path="res://brush.gd" id="1_300vu"]
 [ext_resource type="Script" path="res://object_ref.gd" id="2_3nnra"]
 [ext_resource type="Script" path="res://room_ref.gd" id="3_isilb"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="4_3nnra"]
 [ext_resource type="Script" path="res://map.gd" id="4_khhel"]
 [ext_resource type="Script" path="res://marker.gd" id="5_h75vm"]
 [ext_resource type="Script" path="res://logic_connection.gd" id="6_hl4hu"]
@@ -551,7 +552,7 @@ draw_mode = 2
 script = ExtResource("2_3nnra")
 object = SubResource("Resource_jxchj")
 object_ref_name = "Switch"
-initial_pos = Vector2i(137, 75)
+initial_pos = Vector2i(136, 72)
 flags = {
 "active": true,
 "collide": false,
@@ -565,6 +566,51 @@ properties = {
 "plane": 0
 }
 
+[sub_resource type="Resource" id="Resource_adfcu"]
+script = ExtResource("2_3nnra")
+object = SubResource("Resource_jxchj")
+object_ref_name = "Switch1"
+initial_pos = Vector2i(168, 72)
+flags = {
+"active": true,
+"collide": false,
+"collide_background": false,
+"player": false,
+"visible": true
+}
+var_array = [0]
+def_var_array = [0]
+
+[sub_resource type="Resource" id="Resource_xteq4"]
+script = ExtResource("2_3nnra")
+object = SubResource("Resource_jxchj")
+object_ref_name = "Switch2"
+initial_pos = Vector2i(136, 104)
+flags = {
+"active": true,
+"collide": false,
+"collide_background": false,
+"player": false,
+"visible": true
+}
+var_array = [0]
+def_var_array = [0]
+
+[sub_resource type="Resource" id="Resource_77rku"]
+script = ExtResource("2_3nnra")
+object = SubResource("Resource_jxchj")
+object_ref_name = "Switch3"
+initial_pos = Vector2i(168, 104)
+flags = {
+"active": true,
+"collide": false,
+"collide_background": false,
+"player": false,
+"visible": true
+}
+var_array = [0]
+def_var_array = [0]
+
 [sub_resource type="Resource" id="Resource_u6wbv"]
 script = ExtResource("9_ab1tl")
 
@@ -572,7 +618,7 @@ script = ExtResource("9_ab1tl")
 script = ExtResource("13_ye2ek")
 room_name = "new room"
 map = SubResource("Resource_uakl1")
-object_refs = Array[ExtResource("2_3nnra")]([SubResource("Resource_2mw31"), SubResource("Resource_h70qt")])
+object_refs = Array[ExtResource("2_3nnra")]([SubResource("Resource_2mw31"), SubResource("Resource_h70qt"), SubResource("Resource_adfcu"), SubResource("Resource_xteq4"), SubResource("Resource_77rku")])
 room_logic = SubResource("Resource_u6wbv")
 
 [sub_resource type="Resource" id="Resource_jq8nk"]
@@ -654,8 +700,8 @@ sprite_properties = Array[Dictionary]([{}])
 [resource]
 script = ExtResource("17_j6ksh")
 major_version = 0
-minor_version = 0
-build_version = 133
+minor_version = 1
+build_version = 0
 window = Rect2i(0, 0, 256, 192)
 format_version_string = "0.1"
 sprite_sheets = Array[ExtResource("12_fn2vf")]([SubResource("Resource_wnpwt"), SubResource("Resource_tqyam"), SubResource("Resource_3kvkm")])

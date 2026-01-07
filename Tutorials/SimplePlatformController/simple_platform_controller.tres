@@ -1,13 +1,15 @@
-[gd_resource type="Resource" script_class="IB_GT_GameData" load_steps=107 format=3]
+[gd_resource type="Resource" script_class="IB_GT_GameData" load_steps=109 format=3]
 
 [ext_resource type="Script" path="res://brush.gd" id="1_wcwnn"]
 [ext_resource type="Script" path="res://object_ref.gd" id="2_dva7w"]
 [ext_resource type="Script" path="res://room_ref.gd" id="3_dakrr"]
 [ext_resource type="Script" path="res://game_map.gd" id="4_cls7k"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="4_mdhhv"]
 [ext_resource type="Script" path="res://logic_connection.gd" id="5_43p4a"]
 [ext_resource type="Script" path="res://logic_graph.gd" id="6_5b0g6"]
 [ext_resource type="Script" path="res://logic_node.gd" id="7_fgf6l"]
 [ext_resource type="Script" path="res://logic_variable.gd" id="7_mql1d"]
+[ext_resource type="Script" path="res://logic_frame.gd" id="8_83yen"]
 [ext_resource type="Script" path="res://object.gd" id="8_ryxt0"]
 [ext_resource type="Script" path="res://sprite_sheet.gd" id="9_u65q7"]
 [ext_resource type="Script" path="res://room.gd" id="10_w2or6"]
@@ -18,10 +20,10 @@
 [ext_resource type="Script" path="res://game_data.gd" id="15_4k4i8"]
 [ext_resource type="Script" path="res://beep_fx_block.gd" id="16_3yivp"]
 [ext_resource type="Script" path="res://beep_fx.gd" id="17_dbq4d"]
+[ext_resource type="Script" path="res://sub_graph.gd" id="21_4gf5m"]
 
 [sub_resource type="Resource" id="Resource_gbs6d"]
 script = ExtResource("11_tmask")
-map_name = "unnamed"
 cells = {
 Vector2i(0, 0): 1,
 Vector2i(0, 1): 1,
@@ -102,16 +104,12 @@ Vector2i(27, 17): 1,
 Vector2i(27, 18): 1,
 Vector2i(27, 19): 0
 }
-attrs = {}
-brushes = {}
 
 [sub_resource type="Resource" id="Resource_7k0hk"]
 script = ExtResource("5_43p4a")
 from_node = "3db4f525-17e6-4c2f-88b1-dcc12f742e22"
 to_node = "f70d7205-4098-457d-8073-e55ecd6082e2"
-from_port = 0
 from_port_name = "left"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -129,9 +127,7 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "f70d7205-4098-457d-8073-e55ecd6082e2"
 to_node = "22fd0ac8-6c23-4982-b9c0-b460e0246f07"
-from_port = 0
 from_port_name = "result"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -139,7 +135,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "374ce7d7-0758-4d9f-9787-13f73dbe2bc1"
 to_node = "22fd0ac8-6c23-4982-b9c0-b460e0246f07"
-from_port = 0
 from_port_name = "val"
 to_port = 1
 to_port_name = "b_val"
@@ -149,9 +144,7 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "22fd0ac8-6c23-4982-b9c0-b460e0246f07"
 to_node = "85aa22af-3bb1-449d-85db-b0372770f5ff"
-from_port = 0
 from_port_name = "result"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -169,7 +162,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "85aa22af-3bb1-449d-85db-b0372770f5ff"
 to_node = "02ca84f4-e8b3-47c8-ba7d-2eb73235ca11"
-from_port = 0
 from_port_name = "result"
 to_port = 2
 to_port_name = "x"
@@ -179,17 +171,13 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "6b968975-73b6-403a-8591-b83cf0e3c3cf"
 to_node = "748d236d-8c63-4ea7-9bdf-2f0e689f92b5"
-from_port = 0
 from_port_name = "flow"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_kl7up"]
 script = ExtResource("5_43p4a")
 from_node = "0977f6fc-95bf-4e4f-8f7a-b4a1699f6071"
 to_node = "748d236d-8c63-4ea7-9bdf-2f0e689f92b5"
-from_port = 0
 from_port_name = "output"
 to_port = 1
 to_port_name = "val"
@@ -199,9 +187,7 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "0b0c50ca-e960-46ba-a1fc-939c77271947"
 to_node = "0977f6fc-95bf-4e4f-8f7a-b4a1699f6071"
-from_port = 0
 from_port_name = "val"
-to_port = 0
 to_port_name = "value"
 type = 1
 
@@ -211,7 +197,6 @@ from_node = "62740ead-81ab-48cb-b358-ddd5780c8893"
 to_node = "04de1572-ad0a-4889-869d-56971b7de9ca"
 from_port = 3
 from_port_name = "y"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -219,7 +204,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "d158b497-9f98-414e-87b8-d8e377dad21f"
 to_node = "04de1572-ad0a-4889-869d-56971b7de9ca"
-from_port = 0
 from_port_name = "val"
 to_port = 1
 to_port_name = "b_val"
@@ -229,17 +213,13 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "e53a6507-f517-4e54-b41e-b09b3d6f7799"
 to_node = "d0727716-cc1f-4e06-bd13-2dcb99f97a98"
-from_port = 0
 from_port_name = "flow_out"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_u1t7i"]
 script = ExtResource("5_43p4a")
 from_node = "14b232d8-b41a-483e-b4af-298be8dda629"
 to_node = "d0727716-cc1f-4e06-bd13-2dcb99f97a98"
-from_port = 0
 from_port_name = "out"
 to_port = 1
 to_port_name = "a_val"
@@ -249,31 +229,22 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "d0727716-cc1f-4e06-bd13-2dcb99f97a98"
 to_node = "792e1c30-74c1-491b-8bad-d0a3030d39cd"
-from_port = 0
 from_port_name = "true_flow"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_k353n"]
 script = ExtResource("5_43p4a")
 from_node = "5593eca5-22f1-4f5e-ab51-a106cb59e9b7"
 to_node = "d1c3843e-7583-438c-bad2-3ca3121e0289"
-from_port = 0
 from_port_name = "flow_out"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_g0dui"]
 script = ExtResource("5_43p4a")
 from_node = "d1c3843e-7583-438c-bad2-3ca3121e0289"
 to_node = "02ca84f4-e8b3-47c8-ba7d-2eb73235ca11"
-from_port = 0
 from_port_name = "flow"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_vdcfk"]
 script = ExtResource("5_43p4a")
@@ -281,7 +252,6 @@ from_node = "ab4a1799-37af-4c21-91db-c50a34f3f8db"
 to_node = "6d175588-9cff-4fcb-ab8d-3a4603b4a123"
 from_port = 1
 from_port_name = "sides"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -289,7 +259,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "6d175588-9cff-4fcb-ab8d-3a4603b4a123"
 to_node = "45eb79d5-f336-4c0b-8f8e-9284d41f2161"
-from_port = 0
 from_port_name = "out"
 to_port = 1
 to_port_name = "a_val"
@@ -299,7 +268,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "69d95047-2854-4b74-9221-759515eec2ac"
 to_node = "6d175588-9cff-4fcb-ab8d-3a4603b4a123"
-from_port = 0
 from_port_name = "val"
 to_port = 1
 to_port_name = "b_val"
@@ -309,17 +277,13 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "ab4a1799-37af-4c21-91db-c50a34f3f8db"
 to_node = "45eb79d5-f336-4c0b-8f8e-9284d41f2161"
-from_port = 0
 from_port_name = "flow_out"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_i7yeb"]
 script = ExtResource("5_43p4a")
 from_node = "04de1572-ad0a-4889-869d-56971b7de9ca"
 to_node = "02ca84f4-e8b3-47c8-ba7d-2eb73235ca11"
-from_port = 0
 from_port_name = "result"
 to_port = 3
 to_port_name = "y"
@@ -329,37 +293,27 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "792e1c30-74c1-491b-8bad-d0a3030d39cd"
 to_node = "ab7f80f6-fb8e-4baa-8687-9e3035b24371"
-from_port = 0
 from_port_name = "flow"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_y2ihn"]
 script = ExtResource("5_43p4a")
 from_node = "86621164-8605-443a-8313-85eee3ad4958"
 to_node = "6b968975-73b6-403a-8591-b83cf0e3c3cf"
-from_port = 0
 from_port_name = "flow_out"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_e4wjr"]
 script = ExtResource("5_43p4a")
 from_node = "45eb79d5-f336-4c0b-8f8e-9284d41f2161"
 to_node = "56fe0ce0-7877-4d75-8bfd-20dc65b1d890"
-from_port = 0
 from_port_name = "true_flow"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_12m7t"]
 script = ExtResource("5_43p4a")
 from_node = "62ef7f75-2c62-4a9b-9673-e44df57f4121"
 to_node = "10895ae7-b026-4aee-93f2-8223dc71cffe"
-from_port = 0
 from_port_name = "val"
 to_port = 1
 to_port_name = "b_val"
@@ -369,9 +323,7 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "72b3c93f-27fb-487a-aec7-ba742e2099b3"
 to_node = "10895ae7-b026-4aee-93f2-8223dc71cffe"
-from_port = 0
 from_port_name = "val"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -379,7 +331,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "10895ae7-b026-4aee-93f2-8223dc71cffe"
 to_node = "792e1c30-74c1-491b-8bad-d0a3030d39cd"
-from_port = 0
 from_port_name = "result"
 to_port = 1
 to_port_name = "val"
@@ -389,9 +340,7 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "e8330c1c-9aa3-4554-b78e-4ab1c0eb6c23"
 to_node = "a5c8890f-fe37-4f44-9cd5-fbbc85f0e123"
-from_port = 0
 from_port_name = "val"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -399,7 +348,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "dbdcf158-372e-4c43-b80d-038d86ef86c4"
 to_node = "a5c8890f-fe37-4f44-9cd5-fbbc85f0e123"
-from_port = 0
 from_port_name = "val"
 to_port = 1
 to_port_name = "b_val"
@@ -409,7 +357,6 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "a5c8890f-fe37-4f44-9cd5-fbbc85f0e123"
 to_node = "0977f6fc-95bf-4e4f-8f7a-b4a1699f6071"
-from_port = 0
 from_port_name = "result"
 to_port = 1
 to_port_name = "min"
@@ -419,9 +366,7 @@ type = 1
 script = ExtResource("5_43p4a")
 from_node = "dd937be1-73d9-4ccc-ba7e-59ad5af8b1af"
 to_node = "14b232d8-b41a-483e-b4af-298be8dda629"
-from_port = 0
 from_port_name = "val"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -444,7 +389,6 @@ properties = {
 "const_y": 0
 }
 position = Vector2(2240, -300)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_11dle"]
 script = ExtResource("7_fgf6l")
@@ -455,7 +399,6 @@ properties = {
 "operator": 0
 }
 position = Vector2(1700, 240)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_11ywn"]
 script = ExtResource("7_fgf6l")
@@ -466,7 +409,6 @@ properties = {
 "min": -10
 }
 position = Vector2(1280, 4540)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_0qewc"]
 script = ExtResource("7_fgf6l")
@@ -476,15 +418,22 @@ properties = {
 "variable": 2
 }
 position = Vector2(720, 4540)
-node_size = Vector2(0, 0)
+
+[sub_resource type="Resource" id="Resource_3fbv8"]
+script = ExtResource("7_fgf6l")
+id = "10895ae7-b026-4aee-93f2-8223dc71cffe"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 1
+}
+position = Vector2(1860, 2440)
 
 [sub_resource type="Resource" id="Resource_f4t4m"]
 script = ExtResource("7_fgf6l")
 id = "14b232d8-b41a-483e-b4af-298be8dda629"
 type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
-properties = {}
 position = Vector2(1040, 2480)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_r2mim"]
 script = ExtResource("7_fgf6l")
@@ -495,7 +444,6 @@ properties = {
 "operator": 2
 }
 position = Vector2(1280, -40)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_64fjw"]
 script = ExtResource("7_fgf6l")
@@ -505,7 +453,6 @@ properties = {
 "variable": 0
 }
 position = Vector2(920, 240)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_pfce0"]
 script = ExtResource("7_fgf6l")
@@ -520,7 +467,6 @@ properties = {
 "up": 1
 }
 position = Vector2(440, 20)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_mr4he"]
 script = ExtResource("7_fgf6l")
@@ -531,7 +477,6 @@ properties = {
 "const_opb": 2
 }
 position = Vector2(1060, 6100)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_2phc3"]
 script = ExtResource("7_fgf6l")
@@ -541,7 +486,6 @@ properties = {
 "order": 0
 }
 position = Vector2(400, -300)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_eyu1r"]
 script = ExtResource("7_fgf6l")
@@ -552,15 +496,21 @@ properties = {
 "variable": 1
 }
 position = Vector2(1620, 6100)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_x5k2e"]
 script = ExtResource("7_fgf6l")
 id = "62740ead-81ab-48cb-b358-ddd5780c8893"
 type = "dbdcce8d-d479-45dd-93d0-fcb65460bfa7"
-properties = {}
 position = Vector2(1300, 260)
-node_size = Vector2(0, 0)
+
+[sub_resource type="Resource" id="Resource_kslg5"]
+script = ExtResource("7_fgf6l")
+id = "62ef7f75-2c62-4a9b-9673-e44df57f4121"
+type = "0a7dba4a-4b4c-4ff5-a123-a25221ed370e"
+properties = {
+"variable": 3
+}
+position = Vector2(1400, 2660)
 
 [sub_resource type="Resource" id="Resource_hw8lr"]
 script = ExtResource("7_fgf6l")
@@ -570,7 +520,6 @@ properties = {
 "value": 2
 }
 position = Vector2(460, 6360)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_xeff5"]
 script = ExtResource("7_fgf6l")
@@ -581,15 +530,21 @@ properties = {
 "variable": 2
 }
 position = Vector2(1280, 4260)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_ltm84"]
 script = ExtResource("7_fgf6l")
 id = "6d175588-9cff-4fcb-ab8d-3a4603b4a123"
 type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
-properties = {}
 position = Vector2(820, 6220)
-node_size = Vector2(0, 0)
+
+[sub_resource type="Resource" id="Resource_r3flb"]
+script = ExtResource("7_fgf6l")
+id = "72b3c93f-27fb-487a-aec7-ba742e2099b3"
+type = "3fcab087-5e70-4d3f-8505-93631e535d51"
+properties = {
+"value": 0
+}
+position = Vector2(1460, 2500)
 
 [sub_resource type="Resource" id="Resource_c6n3k"]
 script = ExtResource("7_fgf6l")
@@ -600,7 +555,6 @@ properties = {
 "variable": 2
 }
 position = Vector2(1720, 4260)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_ssdt8"]
 script = ExtResource("7_fgf6l")
@@ -611,7 +565,6 @@ properties = {
 "variable": 2
 }
 position = Vector2(2200, 2160)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_wc1sx"]
 script = ExtResource("7_fgf6l")
@@ -622,7 +575,6 @@ properties = {
 "operator": 0
 }
 position = Vector2(1640, -40)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_6hp06"]
 script = ExtResource("7_fgf6l")
@@ -632,7 +584,16 @@ properties = {
 "order": 0
 }
 position = Vector2(400, 4260)
-node_size = Vector2(0, 0)
+
+[sub_resource type="Resource" id="Resource_c6evr"]
+script = ExtResource("7_fgf6l")
+id = "a5c8890f-fe37-4f44-9cd5-fbbc85f0e123"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 1
+}
+position = Vector2(920, 4720)
 
 [sub_resource type="Resource" id="Resource_n0dfv"]
 script = ExtResource("7_fgf6l")
@@ -646,16 +607,13 @@ properties = {
 "right": 1,
 "up": 1
 }
-position = Vector2(420, 2540)
-node_size = Vector2(0, 0)
+position = Vector2(420, 2660)
 
 [sub_resource type="Resource" id="Resource_mtxij"]
 script = ExtResource("7_fgf6l")
 id = "ab4a1799-37af-4c21-91db-c50a34f3f8db"
 type = "8d886b8c-cfba-40e8-bc9f-da10cfd08542"
-properties = {}
 position = Vector2(400, 6100)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_kj1jh"]
 script = ExtResource("7_fgf6l")
@@ -666,7 +624,6 @@ properties = {
 "variable": 1
 }
 position = Vector2(2640, 2160)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_uak42"]
 script = ExtResource("7_fgf6l")
@@ -677,7 +634,6 @@ properties = {
 "const_opb": 0
 }
 position = Vector2(1360, 2160)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_lykum"]
 script = ExtResource("7_fgf6l")
@@ -687,7 +643,6 @@ properties = {
 "variable": 2
 }
 position = Vector2(1220, 620)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_dpepv"]
 script = ExtResource("7_fgf6l")
@@ -698,7 +653,15 @@ properties = {
 "variable": 1
 }
 position = Vector2(900, -300)
-node_size = Vector2(0, 0)
+
+[sub_resource type="Resource" id="Resource_blvcf"]
+script = ExtResource("7_fgf6l")
+id = "dbdcf158-372e-4c43-b80d-038d86ef86c4"
+type = "0a7dba4a-4b4c-4ff5-a123-a25221ed370e"
+properties = {
+"variable": 3
+}
+position = Vector2(460, 4940)
 
 [sub_resource type="Resource" id="Resource_1na5e"]
 script = ExtResource("7_fgf6l")
@@ -707,8 +670,7 @@ type = "0a7dba4a-4b4c-4ff5-a123-a25221ed370e"
 properties = {
 "variable": 1
 }
-position = Vector2(440, 2380)
-node_size = Vector2(0, 0)
+position = Vector2(440, 2440)
 
 [sub_resource type="Resource" id="Resource_hhy4o"]
 script = ExtResource("7_fgf6l")
@@ -718,7 +680,15 @@ properties = {
 "order": 0
 }
 position = Vector2(400, 2160)
-node_size = Vector2(0, 0)
+
+[sub_resource type="Resource" id="Resource_qkxje"]
+script = ExtResource("7_fgf6l")
+id = "e8330c1c-9aa3-4554-b78e-4ab1c0eb6c23"
+type = "3fcab087-5e70-4d3f-8505-93631e535d51"
+properties = {
+"value": 0
+}
+position = Vector2(520, 4780)
 
 [sub_resource type="Resource" id="Resource_mqhur"]
 script = ExtResource("7_fgf6l")
@@ -729,93 +699,25 @@ properties = {
 "operator": 0
 }
 position = Vector2(940, -40)
-node_size = Vector2(0, 0)
-
-[sub_resource type="Resource" id="Resource_kslg5"]
-script = ExtResource("7_fgf6l")
-id = "62ef7f75-2c62-4a9b-9673-e44df57f4121"
-type = "0a7dba4a-4b4c-4ff5-a123-a25221ed370e"
-properties = {
-"variable": 3
-}
-position = Vector2(1400, 2660)
-node_size = Vector2(0, 0)
-
-[sub_resource type="Resource" id="Resource_3fbv8"]
-script = ExtResource("7_fgf6l")
-id = "10895ae7-b026-4aee-93f2-8223dc71cffe"
-type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
-properties = {
-"const_opb": 0,
-"operator": 1
-}
-position = Vector2(1860, 2440)
-node_size = Vector2(0, 0)
-
-[sub_resource type="Resource" id="Resource_r3flb"]
-script = ExtResource("7_fgf6l")
-id = "72b3c93f-27fb-487a-aec7-ba742e2099b3"
-type = "3fcab087-5e70-4d3f-8505-93631e535d51"
-properties = {
-"value": 0
-}
-position = Vector2(1460, 2500)
-node_size = Vector2(0, 0)
-
-[sub_resource type="Resource" id="Resource_qkxje"]
-script = ExtResource("7_fgf6l")
-id = "e8330c1c-9aa3-4554-b78e-4ab1c0eb6c23"
-type = "3fcab087-5e70-4d3f-8505-93631e535d51"
-properties = {
-"value": 0
-}
-position = Vector2(520, 4780)
-node_size = Vector2(0, 0)
-
-[sub_resource type="Resource" id="Resource_blvcf"]
-script = ExtResource("7_fgf6l")
-id = "dbdcf158-372e-4c43-b80d-038d86ef86c4"
-type = "0a7dba4a-4b4c-4ff5-a123-a25221ed370e"
-properties = {
-"variable": 3
-}
-position = Vector2(460, 4940)
-node_size = Vector2(0, 0)
-
-[sub_resource type="Resource" id="Resource_c6evr"]
-script = ExtResource("7_fgf6l")
-id = "a5c8890f-fe37-4f44-9cd5-fbbc85f0e123"
-type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
-properties = {
-"const_opb": 0,
-"operator": 1
-}
-position = Vector2(920, 4720)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_v32xg"]
 script = ExtResource("7_mql1d")
 name = "speed"
-type = 2
 
 [sub_resource type="Resource" id="Resource_crf0o"]
 script = ExtResource("7_mql1d")
 name = "can_jump"
-type = 2
 
 [sub_resource type="Resource" id="Resource_57fuv"]
 script = ExtResource("7_mql1d")
 name = "y_velocity"
-type = 2
 
 [sub_resource type="Resource" id="Resource_ox7rk"]
 script = ExtResource("7_mql1d")
 name = "jump_strength"
-type = 2
 
 [sub_resource type="Resource" id="Resource_cxbyh"]
 script = ExtResource("6_5b0g6")
-graph_name = "Graph"
 variables = Array[ExtResource("7_mql1d")]([SubResource("Resource_v32xg"), SubResource("Resource_crf0o"), SubResource("Resource_57fuv"), SubResource("Resource_ox7rk")])
 nodes = {
 "02ca84f4-e8b3-47c8-ba7d-2eb73235ca11": SubResource("Resource_hftug"),
@@ -870,13 +772,10 @@ sprite_properties = Array[Dictionary]([{}])
 [sub_resource type="Resource" id="Resource_5c6q5"]
 script = ExtResource("8_ryxt0")
 object_name = "Player"
-animation_frames = Array[int]([])
 animations = [[0]]
 sprite_sheet = SubResource("Resource_wnpwt")
 object_logic = SubResource("Resource_cxbyh")
 draw_mode = 3
-num_dynamic = 0
-single_colour = -1
 properties = {
 "bright": 0,
 "paper_colour": 0
@@ -894,91 +793,50 @@ flags = {
 "player": true,
 "visible": true
 }
-instance_variables = {}
 var_array = [0, 0, 0, 0]
 def_var_array = [1, 0, 0, 7]
-timeline_animations = {}
-timeline_anim_array = []
 current_animation = 0
-current_frame = 0
-is_global = false
-animation_rate = 10
+initial_animation = 0
 
 [sub_resource type="Resource" id="Resource_xmoni"]
 script = ExtResource("6_5b0g6")
-graph_name = "Graph"
-variables = Array[ExtResource("7_mql1d")]([])
-nodes = {}
-connections = Array[ExtResource("5_43p4a")]([])
 
 [sub_resource type="Resource" id="Resource_3chbo"]
 script = ExtResource("10_w2or6")
 room_name = "new room"
 map = SubResource("Resource_gbs6d")
 object_refs = Array[ExtResource("2_dva7w")]([SubResource("Resource_s4uyq")])
-markers = Array[ExtResource("12_3lftk")]([])
 room_logic = SubResource("Resource_xmoni")
 
 [sub_resource type="Resource" id="Resource_46kpy"]
 script = ExtResource("3_dakrr")
 room = SubResource("Resource_3chbo")
 room_ref_name = "new room"
-pos = Vector2i(0, 0)
 props = {
 "ink_colour": 7,
 "paper_colour": 0
 }
 ink_colour = -1
 paper_colour = -1
-var_array = []
-def_var_array = []
 
 [sub_resource type="Resource" id="Resource_r3ltg"]
 script = ExtResource("4_cls7k")
 rooms = Array[ExtResource("3_dakrr")]([SubResource("Resource_46kpy")])
-object_refs = Array[ExtResource("2_dva7w")]([])
-start_location = 0
 
 [sub_resource type="Resource" id="Resource_hvkwg"]
 script = ExtResource("6_5b0g6")
-graph_name = "Graph"
-variables = Array[ExtResource("7_mql1d")]([])
-nodes = {}
-connections = Array[ExtResource("5_43p4a")]([])
-
-[sub_resource type="Resource" id="Resource_d6i5h"]
-script = ExtResource("14_y4arj")
-instrument_name = "instrument"
-grid_position = Vector2i(16, 176)
-grid_size = Vector2i(32, 8)
-type = 0
-value = 0
-properties = {}
-ink_colour = -1
-paper_colour = -1
-ignore_ink_colour = true
-ignore_paper_colour = true
 
 [sub_resource type="Resource" id="Resource_hnmdf"]
 script = ExtResource("11_tmask")
-map_name = "unnamed"
-cells = {}
-attrs = {}
-brushes = {}
 
 [sub_resource type="Resource" id="Resource_v7412"]
 script = ExtResource("6_5b0g6")
-graph_name = "Graph"
-variables = Array[ExtResource("7_mql1d")]([])
-nodes = {}
-connections = Array[ExtResource("5_43p4a")]([])
 
 [sub_resource type="Resource" id="Resource_f4ul4"]
 script = ExtResource("13_1a64m")
 screen_name = "Default"
 is_game_screen = true
 window_position = Vector2i(16, 8)
-instruments = Array[ExtResource("14_y4arj")]([SubResource("Resource_d6i5h")])
 screen_logic = SubResource("Resource_v7412")
 background_colour = -1
 ink_colour = -1
@@ -986,21 +844,13 @@ properties = {
 "ink_colour": 7,
 "paper_colour": 0
 }
-var_array = []
-def_var_array = []
 map = SubResource("Resource_hnmdf")
 
 [sub_resource type="Resource" id="Resource_2eind"]
 script = ExtResource("16_3yivp")
-type = 1
 frames = 20
-frame_length = 50
 pitch = 2000
 pitch_slide = -50
-duty = 128
-duty_slide = 0
-noise_pitch = 100
-noise_pitch_slide = 0
 
 [sub_resource type="Resource" id="Resource_h5due"]
 script = ExtResource("17_dbq4d")
@@ -1009,11 +859,7 @@ blocks = Array[ExtResource("16_3yivp")]([SubResource("Resource_2eind")])
 
 [sub_resource type="Resource" id="Resource_qm1oa"]
 script = ExtResource("9_u65q7")
-sheet_name = ""
 num_sprites = 2
-num_layers = 1
-sprite_width = 8
-sprite_height = 8
 num_pixels_per_sprite = 64
 sprite_data = [[Array[int]([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 1, 0])], [Array[int]([1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1])]]
 sprite_properties = Array[Dictionary]([{
@@ -1027,21 +873,17 @@ sprite_properties = Array[Dictionary]([{
 [resource]
 script = ExtResource("15_4k4i8")
 major_version = 0
-minor_version = 0
-build_version = 81
+minor_version = 1
+build_version = 0
 window = Rect2i(0, 0, 224, 160)
 format_version_string = "0.1"
 sprite_sheets = Array[ExtResource("9_u65q7")]([SubResource("Resource_wnpwt")])
 tile_sheet = SubResource("Resource_qm1oa")
 objects = Array[ExtResource("8_ryxt0")]([SubResource("Resource_5c6q5")])
 graph_resource = SubResource("Resource_hvkwg")
-global_variables = Array[int]([])
 rooms = Array[ExtResource("10_w2or6")]([SubResource("Resource_3chbo")])
 game_map = SubResource("Resource_r3ltg")
 screens = Array[ExtResource("13_1a64m")]([SubResource("Resource_f4ul4")])
-initial_screen = 0
-text_data = []
-brushes = Array[ExtResource("1_wcwnn")]([])
 sounds = {
 "beep_fx": [SubResource("Resource_h5due")]
 }

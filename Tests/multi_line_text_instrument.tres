@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="IB_GT_GameData" format=3]
+
+[ext_resource type="Script" path="res://brush.gd" id="1_6uj88"]
+[ext_resource type="Script" path="res://object_ref.gd" id="2_kf0gv"]
+[ext_resource type="Script" path="res://room_ref.gd" id="3_iykkl"]
+[ext_resource type="Script" path="res://game_map.gd" id="4_tlvps"]
+[ext_resource type="Script" path="res://logic_connection.gd" id="5_677fn"]
+[ext_resource type="Script" path="res://logic_frame.gd" id="6_mxuud"]
+[ext_resource type="Script" path="res://logic_graph.gd" id="7_tiitj"]
+[ext_resource type="Script" path="res://logic_variable.gd" id="8_wfohv"]
+[ext_resource type="Script" path="res://object.gd" id="9_qtmoi"]
+[ext_resource type="Script" path="res://room.gd" id="10_f3cha"]
+[ext_resource type="Script" path="res://screen.gd" id="11_55ha8"]
+[ext_resource type="Script" path="res://instrument.gd" id="12_eb0i0"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="13_jxgn4"]
+[ext_resource type="Script" path="res://map.gd" id="14_wyc0a"]
+[ext_resource type="Script" path="res://game_data.gd" id="15_5gub8"]
+[ext_resource type="Script" path="res://beep_fx_block.gd" id="16_u1d4w"]
+[ext_resource type="Script" path="res://beep_fx.gd" id="17_y4160"]
+[ext_resource type="Script" path="res://sprite_sheet.gd" id="18_h6p0o"]
+[ext_resource type="Script" path="res://sub_graph.gd" id="19_wwuxa"]
+
+[sub_resource type="Resource" id="Resource_r3ltg"]
+script = ExtResource("4_tlvps")
+
+[sub_resource type="Resource" id="Resource_hvkwg"]
+script = ExtResource("7_tiitj")
+
+[sub_resource type="Resource" id="Resource_6uj88"]
+script = ExtResource("12_eb0i0")
+instrument_name = "instrument"
+grid_position = Vector2i(48, 32)
+grid_size = Vector2i(136, 72)
+type = 1
+
+[sub_resource type="Resource" id="Resource_kf0gv"]
+script = ExtResource("12_eb0i0")
+instrument_name = "instrument2"
+grid_position = Vector2i(48, 144)
+grid_size = Vector2i(32, 8)
+value = 1234
+
+[sub_resource type="Resource" id="Resource_iykkl"]
+script = ExtResource("12_eb0i0")
+instrument_name = "instrument3"
+grid_position = Vector2i(120, 144)
+grid_size = Vector2i(56, 8)
+type = 4
+value = 1792
+
+[sub_resource type="Resource" id="Resource_3rjlj"]
+script = ExtResource("14_wyc0a")
+metadata/_custom_type_script = "uid://bstlhmjgmke7a"
+
+[sub_resource type="Resource" id="Resource_oe7tb"]
+script = ExtResource("7_tiitj")
+metadata/_custom_type_script = "uid://cx1khln4eb0rb"
+
+[sub_resource type="Resource" id="Resource_f4ul4"]
+script = ExtResource("11_55ha8")
+screen_name = "Default"
+instruments = Array[ExtResource("12_eb0i0")]([SubResource("Resource_6uj88"), SubResource("Resource_kf0gv"), SubResource("Resource_iykkl")])
+screen_logic = SubResource("Resource_oe7tb")
+map = SubResource("Resource_3rjlj")
+
+[sub_resource type="Resource" id="Resource_2eind"]
+script = ExtResource("16_u1d4w")
+frames = 20
+pitch = 2000
+pitch_slide = -50
+
+[sub_resource type="Resource" id="Resource_h5due"]
+script = ExtResource("17_y4160")
+fx_name = "Fire"
+blocks = Array[ExtResource("16_u1d4w")]([SubResource("Resource_2eind")])
+
+[sub_resource type="Resource" id="Resource_wnpwt"]
+script = ExtResource("18_h6p0o")
+sheet_name = "Main"
+num_layers = 2
+sprite_width = 16
+sprite_height = 16
+num_pixels_per_sprite = 256
+
+[sub_resource type="Resource" id="Resource_qm1oa"]
+script = ExtResource("18_h6p0o")
+num_pixels_per_sprite = 64
+
+[resource]
+script = ExtResource("15_5gub8")
+window = Rect2i(0, 0, 256, 192)
+format_version_string = "0.1"
+sprite_sheets = Array[ExtResource("18_h6p0o")]([SubResource("Resource_wnpwt")])
+tile_sheet = SubResource("Resource_qm1oa")
+graph_resource = SubResource("Resource_hvkwg")
+game_map = SubResource("Resource_r3ltg")
+screens = Array[ExtResource("11_55ha8")]([SubResource("Resource_f4ul4")])
+text_data = ["Hello World!
+On
+Multiple
+Lines!"]
+sounds = {
+"beep_fx": [SubResource("Resource_h5due")]
+}
+max_dynamic_objects = 0
+max_animated_tiles = 10

@@ -1,8 +1,9 @@
-[gd_resource type="Resource" script_class="IB_GT_GameData" load_steps=85 format=3]
+[gd_resource type="Resource" script_class="IB_GT_GameData" load_steps=86 format=3]
 
 [ext_resource type="Script" path="res://brush.gd" id="1_awgsu"]
 [ext_resource type="Script" path="res://object_ref.gd" id="2_ierb0"]
 [ext_resource type="Script" path="res://room_ref.gd" id="3_2vhsu"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="4_2vhsu"]
 [ext_resource type="Script" path="res://game_map.gd" id="4_3emr0"]
 [ext_resource type="Script" path="res://logic_connection.gd" id="5_2ooji"]
 [ext_resource type="Script" path="res://logic_frame.gd" id="6_h0fa8"]
@@ -377,6 +378,17 @@ properties = {
 }
 position = Vector2(1580, 1380)
 
+[sub_resource type="Resource" id="Resource_h24ol"]
+script = ExtResource("8_ierb0")
+id = "a3369476-66e3-4390-bfea-05408f689b73"
+type = "88114bb7-593b-4a7e-8cfb-13c7022511bc"
+properties = {
+"tile": 1,
+"x": 16,
+"y": 10
+}
+position = Vector2(3060, 1160)
+
 [sub_resource type="Resource" id="Resource_fc2ph"]
 script = ExtResource("8_ierb0")
 id = "b14da5a0-043f-40c7-943a-a6c03acd18fb"
@@ -416,6 +428,17 @@ properties = {
 "mode": true
 }
 position = Vector2(2540, 2460)
+
+[sub_resource type="Resource" id="Resource_cx2oe"]
+script = ExtResource("8_ierb0")
+id = "e0bf59d6-b7b5-4f8d-a0cd-c508f1e6e59d"
+type = "88114bb7-593b-4a7e-8cfb-13c7022511bc"
+properties = {
+"tile": 4,
+"x": 16,
+"y": 10
+}
+position = Vector2(3340, 2080)
 
 [sub_resource type="Resource" id="Resource_ljgqh"]
 script = ExtResource("8_ierb0")
@@ -480,28 +503,6 @@ properties = {
 "const_opb": 1
 }
 position = Vector2(1100, 900)
-
-[sub_resource type="Resource" id="Resource_h24ol"]
-script = ExtResource("8_ierb0")
-id = "a3369476-66e3-4390-bfea-05408f689b73"
-type = "88114bb7-593b-4a7e-8cfb-13c7022511bc"
-properties = {
-"tile": 1,
-"x": 16,
-"y": 10
-}
-position = Vector2(3060, 1160)
-
-[sub_resource type="Resource" id="Resource_cx2oe"]
-script = ExtResource("8_ierb0")
-id = "e0bf59d6-b7b5-4f8d-a0cd-c508f1e6e59d"
-type = "88114bb7-593b-4a7e-8cfb-13c7022511bc"
-properties = {
-"tile": 4,
-"x": 16,
-"y": 10
-}
-position = Vector2(3340, 2080)
 
 [sub_resource type="Resource" id="Resource_rdsl3"]
 script = ExtResource("8_bptvk")
@@ -617,15 +618,26 @@ num_pixels_per_sprite = 64
 sprite_data = [[Array[int]([0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0])], [Array[int]([0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0])], [Array[int]([0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0])], [Array[int]([0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0])], [Array[int]([1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1])]]
 sprite_properties = Array[Dictionary]([{
 "frame_count": 4.0,
+"ink_colour": 2,
 "rate": 5.0,
 "type": 0.0
-}, {}, {}, {}, {}])
+}, {
+"frame_count": 0.0,
+"ink_colour": 6,
+"rate": 0.0,
+"type": 0.0
+}, {
+"frame_count": 0.0,
+"ink_colour": 1,
+"rate": 0.0,
+"type": 0.0
+}, {}, {}])
 
 [resource]
 script = ExtResource("15_fjbmf")
 major_version = 0
-minor_version = 0
-build_version = 136
+minor_version = 1
+build_version = 0
 window = Rect2i(0, 0, 240, 160)
 format_version_string = "0.1"
 sprite_sheets = Array[ExtResource("18_orvht")]([SubResource("Resource_wnpwt")])

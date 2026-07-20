@@ -1,0 +1,2041 @@
+[gd_resource type="Resource" script_class="IB_GT_GameData" format=3]
+
+[ext_resource type="Script" path="res://brush.gd" id="1"]
+[ext_resource type="Script" path="res://object_ref.gd" id="2"]
+[ext_resource type="Script" path="res://logic_connection.gd" id="3"]
+[ext_resource type="Script" path="res://logic_frame.gd" id="4"]
+[ext_resource type="Script" path="res://logic_node.gd" id="5"]
+[ext_resource type="Script" path="res://logic_graph.gd" id="6"]
+[ext_resource type="Script" path="res://logic_variable.gd" id="7"]
+[ext_resource type="Script" path="res://logic_definition.gd" id="8"]
+[ext_resource type="Script" path="res://logic_variable_definition.gd" id="9"]
+[ext_resource type="Script" path="res://object.gd" id="10"]
+[ext_resource type="Script" path="res://sprite_sheet.gd" id="11"]
+[ext_resource type="Script" path="res://room_ref.gd" id="12"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="13"]
+[ext_resource type="Script" path="res://map.gd" id="14"]
+[ext_resource type="Script" path="res://marker.gd" id="15"]
+[ext_resource type="Script" path="res://room.gd" id="16"]
+[ext_resource type="Script" path="res://game_map.gd" id="17"]
+[ext_resource type="Script" path="res://screen.gd" id="18"]
+[ext_resource type="Script" path="res://instrument.gd" id="19"]
+[ext_resource type="Script" path="res://game_data.gd" id="20"]
+[ext_resource type="Script" path="res://beep_fx_block.gd" id="21"]
+[ext_resource type="Script" path="res://beep_fx.gd" id="22"]
+[ext_resource type="Script" path="res://sub_graph.gd" id="23"]
+
+[sub_resource type="Resource" id="Resource_otrdd"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}]]
+
+[sub_resource type="Resource" id="Resource_3v414"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}]]
+
+[sub_resource type="Resource" id="Resource_yep1v"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}]]
+
+[sub_resource type="Resource" id="Resource_sfowi"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}]]
+
+[sub_resource type="Resource" id="Resource_1l4g5"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}]]
+
+[sub_resource type="Resource" id="Resource_hdi2x"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}]]
+
+[sub_resource type="Resource" id="Resource_5ogxn"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": null
+}, {
+"attr": null,
+"tile": 0
+}, {
+"attr": null,
+"tile": 0
+}]]
+
+[sub_resource type="Resource" id="Resource_belkm"]
+script = ExtResource("1")
+contents = [[{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": null
+}], [{
+"attr": null,
+"tile": 0
+}], [{
+"attr": null,
+"tile": 0
+}]]
+
+[sub_resource type="Resource" id="Resource_u778e"]
+script = ExtResource("3")
+from_node = "6b782445-1d11-4747-a821-6c0250a59d35"
+to_node = "00f9b2b6-b0dd-479b-bf75-61a799f4bd11"
+from_port = 0
+from_port_name = "left"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_gnrc3"]
+script = ExtResource("3")
+from_node = "6b782445-1d11-4747-a821-6c0250a59d35"
+to_node = "00f9b2b6-b0dd-479b-bf75-61a799f4bd11"
+from_port = 1
+from_port_name = "right"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_tu8gy"]
+script = ExtResource("3")
+from_node = "6b782445-1d11-4747-a821-6c0250a59d35"
+to_node = "ffab03fb-82b2-47f2-b2db-4dfb930dcdfb"
+from_port = 2
+from_port_name = "up"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_q1vej"]
+script = ExtResource("3")
+from_node = "6b782445-1d11-4747-a821-6c0250a59d35"
+to_node = "ffab03fb-82b2-47f2-b2db-4dfb930dcdfb"
+from_port = 3
+from_port_name = "down"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_6gatt"]
+script = ExtResource("3")
+from_node = "00f9b2b6-b0dd-479b-bf75-61a799f4bd11"
+to_node = "e0364b86-3c89-4440-9c08-bf23ce752cc7"
+from_port = 0
+from_port_name = "result"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_j0kre"]
+script = ExtResource("3")
+from_node = "37dd806f-bb5b-4707-9591-012d4e7cb90a"
+to_node = "e0364b86-3c89-4440-9c08-bf23ce752cc7"
+from_port = 2
+from_port_name = "x"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_6tiqa"]
+script = ExtResource("3")
+from_node = "ffab03fb-82b2-47f2-b2db-4dfb930dcdfb"
+to_node = "9d598a9a-bc12-44f5-8d03-903d18c2a818"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_jw8iv"]
+script = ExtResource("3")
+from_node = "37dd806f-bb5b-4707-9591-012d4e7cb90a"
+to_node = "9d598a9a-bc12-44f5-8d03-903d18c2a818"
+from_port = 3
+from_port_name = "y"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_xqrat"]
+script = ExtResource("3")
+from_node = "e53718eb-ea80-4584-ba08-94eb841b55ea"
+to_node = "8d91b4a4-64eb-44a1-a317-ff90c1f9ad59"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_lnft7"]
+script = ExtResource("3")
+from_node = "e0364b86-3c89-4440-9c08-bf23ce752cc7"
+to_node = "8d91b4a4-64eb-44a1-a317-ff90c1f9ad59"
+from_port = 0
+from_port_name = "result"
+to_port = 2
+to_port_name = "x"
+type = 1
+
+[sub_resource type="Resource" id="Resource_0auad"]
+script = ExtResource("3")
+from_node = "9d598a9a-bc12-44f5-8d03-903d18c2a818"
+to_node = "8d91b4a4-64eb-44a1-a317-ff90c1f9ad59"
+from_port = 0
+from_port_name = "result"
+to_port = 3
+to_port_name = "y"
+type = 1
+
+[sub_resource type="Resource" id="Resource_3hp6f"]
+script = ExtResource("3")
+from_node = "c067c22c-d3f3-4864-a379-9b0f6309a0bb"
+to_node = "94bc21d0-5232-43fc-96f4-6e7901f1fb83"
+from_port = 0
+from_port_name = "left"
+to_port = 0
+to_port_name = "left"
+type = 1
+
+[sub_resource type="Resource" id="Resource_n5ucq"]
+script = ExtResource("3")
+from_node = "c067c22c-d3f3-4864-a379-9b0f6309a0bb"
+to_node = "94bc21d0-5232-43fc-96f4-6e7901f1fb83"
+from_port = 1
+from_port_name = "right"
+to_port = 1
+to_port_name = "right"
+type = 1
+
+[sub_resource type="Resource" id="Resource_egvwp"]
+script = ExtResource("3")
+from_node = "c067c22c-d3f3-4864-a379-9b0f6309a0bb"
+to_node = "94bc21d0-5232-43fc-96f4-6e7901f1fb83"
+from_port = 2
+from_port_name = "up"
+to_port = 2
+to_port_name = "up"
+type = 1
+
+[sub_resource type="Resource" id="Resource_xqcl1"]
+script = ExtResource("3")
+from_node = "c067c22c-d3f3-4864-a379-9b0f6309a0bb"
+to_node = "94bc21d0-5232-43fc-96f4-6e7901f1fb83"
+from_port = 3
+from_port_name = "down"
+to_port = 3
+to_port_name = "down"
+type = 1
+
+[sub_resource type="Resource" id="Resource_2sgxd"]
+script = ExtResource("3")
+from_node = "4c676a34-f729-4dc4-b5d8-c1bd07e9aa5c"
+to_node = "dee229aa-c78d-4e09-8a81-7a0b9203ae2b"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_ww36i"]
+script = ExtResource("3")
+from_node = "94bc21d0-5232-43fc-96f4-6e7901f1fb83"
+to_node = "dee229aa-c78d-4e09-8a81-7a0b9203ae2b"
+from_port = 0
+from_port_name = "direction"
+to_port = 2
+to_port_name = "animation"
+type = 1
+
+[sub_resource type="Resource" id="Resource_m0cuy"]
+script = ExtResource("5")
+id = "e0364b86-3c89-4440-9c08-bf23ce752cc7"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(1000, 740)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_7c86m"]
+script = ExtResource("5")
+id = "ffab03fb-82b2-47f2-b2db-4dfb930dcdfb"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(440, 1300)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_icgp4"]
+script = ExtResource("5")
+id = "8d91b4a4-64eb-44a1-a317-ff90c1f9ad59"
+type = "53f3a6c9-2666-4c7f-8094-327c49e6771f"
+properties = {
+"const_x": 0,
+"const_y": 0
+}
+position = Vector2(1460, 580)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_oxh5j"]
+script = ExtResource("5")
+id = "9d598a9a-bc12-44f5-8d03-903d18c2a818"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(1000, 1000)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_38gjs"]
+script = ExtResource("5")
+id = "e53718eb-ea80-4584-ba08-94eb841b55ea"
+type = "ea060114-986d-40b8-8197-fd1408d3d6d3"
+properties = {}
+position = Vector2(-680, 580)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_2pb18"]
+script = ExtResource("5")
+id = "37dd806f-bb5b-4707-9591-012d4e7cb90a"
+type = "dbdcce8d-d479-45dd-93d0-fcb65460bfa7"
+properties = {}
+position = Vector2(440, 980)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_xl64o"]
+script = ExtResource("5")
+id = "00f9b2b6-b0dd-479b-bf75-61a799f4bd11"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(440, 740)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_1tfp4"]
+script = ExtResource("5")
+id = "6b782445-1d11-4747-a821-6c0250a59d35"
+type = "ca52338c-d006-4083-9ed0-794f54f2c3ec"
+properties = {
+"down": 1,
+"fire": 1,
+"left": -1,
+"mode": 0,
+"right": 1,
+"up": -1
+}
+position = Vector2(-300, 780)
+node_size = Vector2(0, 0)
+tab = 1
+
+[sub_resource type="Resource" id="Resource_c4q2o"]
+script = ExtResource("5")
+id = "4c676a34-f729-4dc4-b5d8-c1bd07e9aa5c"
+type = "ea060114-986d-40b8-8197-fd1408d3d6d3"
+properties = {
+"order": 0,
+"skip": 0
+}
+position = Vector2(-460, 740)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_tqnwr"]
+script = ExtResource("5")
+id = "c067c22c-d3f3-4864-a379-9b0f6309a0bb"
+type = "ca52338c-d006-4083-9ed0-794f54f2c3ec"
+properties = {
+"down": 1,
+"fire": 0,
+"left": 1,
+"mode": 0,
+"right": 1,
+"up": 1
+}
+position = Vector2(-580, 1100)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_vvkth"]
+script = ExtResource("5")
+id = "94bc21d0-5232-43fc-96f4-6e7901f1fb83"
+type = "5e36b9c3-0027-48b2-9d94-6c495c08667d"
+properties = {
+"down": 4,
+"left": 1,
+"none": 0,
+"right": 2,
+"up": 3,
+"vertical": false
+}
+position = Vector2(80, 1120)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ya1n5"]
+script = ExtResource("5")
+id = "dee229aa-c78d-4e09-8a81-7a0b9203ae2b"
+type = "65005ffa-d937-4887-b6a1-cd39b6cebee6"
+properties = {
+"animation": 0,
+"frame": -1,
+"rate": -1
+}
+position = Vector2(620, 740)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_2x6ah"]
+script = ExtResource("6")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("7")]([])
+nodes = {
+"00f9b2b6-b0dd-479b-bf75-61a799f4bd11": SubResource("Resource_xl64o"),
+"37dd806f-bb5b-4707-9591-012d4e7cb90a": SubResource("Resource_2pb18"),
+"4c676a34-f729-4dc4-b5d8-c1bd07e9aa5c": SubResource("Resource_c4q2o"),
+"6b782445-1d11-4747-a821-6c0250a59d35": SubResource("Resource_1tfp4"),
+"8d91b4a4-64eb-44a1-a317-ff90c1f9ad59": SubResource("Resource_icgp4"),
+"94bc21d0-5232-43fc-96f4-6e7901f1fb83": SubResource("Resource_vvkth"),
+"9d598a9a-bc12-44f5-8d03-903d18c2a818": SubResource("Resource_oxh5j"),
+"c067c22c-d3f3-4864-a379-9b0f6309a0bb": SubResource("Resource_tqnwr"),
+"dee229aa-c78d-4e09-8a81-7a0b9203ae2b": SubResource("Resource_ya1n5"),
+"e0364b86-3c89-4440-9c08-bf23ce752cc7": SubResource("Resource_m0cuy"),
+"e53718eb-ea80-4584-ba08-94eb841b55ea": SubResource("Resource_38gjs"),
+"ffab03fb-82b2-47f2-b2db-4dfb930dcdfb": SubResource("Resource_7c86m")
+}
+connections = Array[ExtResource("3")]([SubResource("Resource_u778e"), SubResource("Resource_gnrc3"), SubResource("Resource_tu8gy"), SubResource("Resource_q1vej"), SubResource("Resource_6gatt"), SubResource("Resource_j0kre"), SubResource("Resource_6tiqa"), SubResource("Resource_jw8iv"), SubResource("Resource_xqrat"), SubResource("Resource_lnft7"), SubResource("Resource_0auad"), SubResource("Resource_3hp6f"), SubResource("Resource_n5ucq"), SubResource("Resource_egvwp"), SubResource("Resource_xqcl1"), SubResource("Resource_2sgxd"), SubResource("Resource_ww36i")])
+frames = Array[ExtResource("4")]([])
+inputs = Array[String]([])
+outputs = Array[String]([])
+tabs = Array[Dictionary]([{
+"id": 1,
+"name": "4Way Move Controller",
+"offset": Vector2(-363.95016, -189.42767),
+"zoom": 0.31046063
+}])
+main_tab = {
+"offset": Vector2(-408.66956, 147.42407),
+"zoom": 0.55
+}
+
+[sub_resource type="Resource" id="Resource_rbyxs"]
+script = ExtResource("8")
+declaration = SubResource("Resource_2x6ah")
+variable_definitions = Dictionary[ExtResource("7"), ExtResource("9")]({})
+temporary_variables = Array[ExtResource("9")]([])
+
+[sub_resource type="Resource" id="Resource_l6vqa"]
+script = ExtResource("11")
+sheet_name = "Main (imported)"
+num_sprites = 9
+num_layers = 2
+sprite_width = 16
+sprite_height = 16
+num_pixels_per_sprite = 256
+sprite_data = [[Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), Array[int]([1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1])]]
+sprite_properties = Array[Dictionary]([{}, {}, {}, {}, {}, {}, {}, {}, {}])
+
+[sub_resource type="Resource" id="Resource_1oxks"]
+script = ExtResource("10")
+object_name = "player"
+animation_frames = Array[int]([])
+animations = [[0], [5, 6], [3, 4], [7, 8], [1, 2]]
+sprite_sheet = SubResource("Resource_l6vqa")
+object_logic = SubResource("Resource_2x6ah")
+draw_mode = 3
+num_dynamic = 0
+single_colour = -1
+properties = {}
+
+[sub_resource type="Resource" id="Resource_h4wp8"]
+script = ExtResource("2")
+object = SubResource("Resource_1oxks")
+object_ref_name = "player"
+initial_pos = Vector2i(82, 82)
+flags = {
+"active": true,
+"collide": false,
+"collide_background": true,
+"player": true,
+"visible": true
+}
+on_layers = 1
+intersect_layers = 1
+instance_variables = {}
+var_array = []
+def_var_array = []
+logic_definition = SubResource("Resource_rbyxs")
+timeline_animations = {}
+timeline_anim_array = []
+current_animation = -1
+initial_animation = -1
+animation = 0
+current_frame = 0
+is_global = true
+animation_rate = 10
+properties = {
+"plane": 0
+}
+
+[sub_resource type="Resource" id="Resource_vtgm3"]
+script = ExtResource("3")
+from_node = "ca12c31e-9e26-49c9-9411-1b07386a392a"
+to_node = "c1a35489-c3b7-4f3d-851f-a0baabb51710"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_uvtjd"]
+script = ExtResource("3")
+from_node = "ca12c31e-9e26-49c9-9411-1b07386a392a"
+to_node = "abad9103-7108-43e7-8628-3c613f8919f5"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_y77l3"]
+script = ExtResource("3")
+from_node = "ca12c31e-9e26-49c9-9411-1b07386a392a"
+to_node = "dbbe8dfd-8c5e-463b-8b29-53da791e437e"
+from_port = 0
+from_port_name = "flow_body"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_x0doc"]
+script = ExtResource("3")
+from_node = "ca12c31e-9e26-49c9-9411-1b07386a392a"
+to_node = "1ead4f4d-1ee8-4e07-8f65-7b224ea6a52f"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_ubx4b"]
+script = ExtResource("3")
+from_node = "1ead4f4d-1ee8-4e07-8f65-7b224ea6a52f"
+to_node = "dbbe8dfd-8c5e-463b-8b29-53da791e437e"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_fhfgm"]
+script = ExtResource("3")
+from_node = "dbbe8dfd-8c5e-463b-8b29-53da791e437e"
+to_node = "800aa342-57e9-4371-b84f-7344d16e0192"
+from_port = 0
+from_port_name = "true_flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_njt5u"]
+script = ExtResource("3")
+from_node = "c1a35489-c3b7-4f3d-851f-a0baabb51710"
+to_node = "800aa342-57e9-4371-b84f-7344d16e0192"
+from_port = 0
+from_port_name = "output"
+to_port = 1
+to_port_name = "x"
+type = 1
+
+[sub_resource type="Resource" id="Resource_gsf66"]
+script = ExtResource("3")
+from_node = "abad9103-7108-43e7-8628-3c613f8919f5"
+to_node = "800aa342-57e9-4371-b84f-7344d16e0192"
+from_port = 0
+from_port_name = "output"
+to_port = 2
+to_port_name = "y"
+type = 1
+
+[sub_resource type="Resource" id="Resource_shaix"]
+script = ExtResource("3")
+from_node = "1ead4f4d-1ee8-4e07-8f65-7b224ea6a52f"
+to_node = "800aa342-57e9-4371-b84f-7344d16e0192"
+from_port = 0
+from_port_name = "val"
+to_port = 3
+to_port_name = "brush"
+type = 1
+
+[sub_resource type="Resource" id="Resource_knv2f"]
+script = ExtResource("3")
+from_node = "c13ca8c1-275f-449b-9310-c95bfe4b4fd0"
+to_node = "ca12c31e-9e26-49c9-9411-1b07386a392a"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_bvj60"]
+script = ExtResource("3")
+from_node = "2cd6beee-4f76-4dcb-9267-08e66b9e0911"
+to_node = "bd2b5759-181f-4316-b0f2-aa8824a5af19"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_yg3cj"]
+script = ExtResource("3")
+from_node = "2cd6beee-4f76-4dcb-9267-08e66b9e0911"
+to_node = "2f027295-5e66-4261-bd79-e3220f8cc0ad"
+from_port = 0
+from_port_name = "val"
+to_port = 3
+to_port_name = "brush"
+type = 1
+
+[sub_resource type="Resource" id="Resource_vmldx"]
+script = ExtResource("3")
+from_node = "2fe85b34-d16d-4044-93d2-6be5f268d952"
+to_node = "2f027295-5e66-4261-bd79-e3220f8cc0ad"
+from_port = 0
+from_port_name = "output"
+to_port = 1
+to_port_name = "x"
+type = 1
+
+[sub_resource type="Resource" id="Resource_6g6eg"]
+script = ExtResource("3")
+from_node = "bd2b5759-181f-4316-b0f2-aa8824a5af19"
+to_node = "2f027295-5e66-4261-bd79-e3220f8cc0ad"
+from_port = 0
+from_port_name = "true_flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_0qmxg"]
+script = ExtResource("3")
+from_node = "183a5818-d7d2-4747-a177-a149b3555c0c"
+to_node = "2f027295-5e66-4261-bd79-e3220f8cc0ad"
+from_port = 0
+from_port_name = "output"
+to_port = 2
+to_port_name = "y"
+type = 1
+
+[sub_resource type="Resource" id="Resource_krwcs"]
+script = ExtResource("3")
+from_node = "ca12c31e-9e26-49c9-9411-1b07386a392a"
+to_node = "990074f7-490b-46e9-b2ca-2b68f4c4cc9f"
+from_port = 2
+from_port_name = "flow_exit"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_6j1g0"]
+script = ExtResource("3")
+from_node = "990074f7-490b-46e9-b2ca-2b68f4c4cc9f"
+to_node = "bd2b5759-181f-4316-b0f2-aa8824a5af19"
+from_port = 0
+from_port_name = "flow_body"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_ytfq6"]
+script = ExtResource("3")
+from_node = "990074f7-490b-46e9-b2ca-2b68f4c4cc9f"
+to_node = "2cd6beee-4f76-4dcb-9267-08e66b9e0911"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_n4u1r"]
+script = ExtResource("3")
+from_node = "990074f7-490b-46e9-b2ca-2b68f4c4cc9f"
+to_node = "2fe85b34-d16d-4044-93d2-6be5f268d952"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_wfv0x"]
+script = ExtResource("3")
+from_node = "990074f7-490b-46e9-b2ca-2b68f4c4cc9f"
+to_node = "183a5818-d7d2-4747-a177-a149b3555c0c"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_11t8t"]
+script = ExtResource("5")
+id = "c13ca8c1-275f-449b-9310-c95bfe4b4fd0"
+type = "483161ff-419b-4b86-af51-a4373d982601"
+properties = {}
+position = Vector2(-180, -1180)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ot0d4"]
+script = ExtResource("5")
+id = "ca12c31e-9e26-49c9-9411-1b07386a392a"
+type = "d7885d0e-2af7-41b0-b7e9-b6bbab31fa86"
+properties = {
+"end": 4,
+"start": 0,
+"step": 1
+}
+position = Vector2(200, -1180)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_xhhty"]
+script = ExtResource("5")
+id = "c1a35489-c3b7-4f3d-851f-a0baabb51710"
+type = "5edff22e-62eb-407f-912b-880916a887fc"
+properties = {
+"index": 0,
+"mode": 1,
+"values": Array[int]([0, 16, 16, 0])
+}
+position = Vector2(1440, -780)
+node_size = Vector2(393.60013, 493)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_e5oom"]
+script = ExtResource("5")
+id = "abad9103-7108-43e7-8628-3c613f8919f5"
+type = "5edff22e-62eb-407f-912b-880916a887fc"
+properties = {
+"index": 0,
+"mode": 1,
+"values": Array[int]([0, 0, 16, 16])
+}
+position = Vector2(1440, -260)
+node_size = Vector2(389.19995, 482.00012)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_uvbk1"]
+script = ExtResource("5")
+id = "800aa342-57e9-4371-b84f-7344d16e0192"
+type = "5ddde04c-6e4a-469b-bca3-9db67736dbb5"
+properties = {
+"const_brush": 0,
+"const_x": 0,
+"const_y": 0
+}
+position = Vector2(2620, -1180)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_bcpsu"]
+script = ExtResource("5")
+id = "dbbe8dfd-8c5e-463b-8b29-53da791e437e"
+type = "9700ab27-9c03-4439-9aef-c7556a9f204e"
+properties = {
+"comparator": 3,
+"const_opb": 0
+}
+position = Vector2(2120, -1180)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_reao2"]
+script = ExtResource("5")
+id = "1ead4f4d-1ee8-4e07-8f65-7b224ea6a52f"
+type = "0a7dba4a-4b4c-4ff5-a123-a25221ed370e"
+properties = {
+"index": 0,
+"variable": 0
+}
+position = Vector2(1640, -1040)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_3v8dp"]
+script = ExtResource("5")
+id = "2cd6beee-4f76-4dcb-9267-08e66b9e0911"
+type = "0a7dba4a-4b4c-4ff5-a123-a25221ed370e"
+properties = {
+"index": 0,
+"variable": 1
+}
+position = Vector2(1300, 900)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_6juv3"]
+script = ExtResource("5")
+id = "2fe85b34-d16d-4044-93d2-6be5f268d952"
+type = "5edff22e-62eb-407f-912b-880916a887fc"
+properties = {
+"index": 0,
+"mode": 1,
+"values": Array[int]([0, 8, 23, 8])
+}
+position = Vector2(1100, 1160)
+node_size = Vector2(396, 481.00043)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_13fg3"]
+script = ExtResource("5")
+id = "bd2b5759-181f-4316-b0f2-aa8824a5af19"
+type = "9700ab27-9c03-4439-9aef-c7556a9f204e"
+properties = {
+"comparator": 3,
+"const_opb": 0
+}
+position = Vector2(1780, 760)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_8j6im"]
+script = ExtResource("5")
+id = "183a5818-d7d2-4747-a177-a149b3555c0c"
+type = "5edff22e-62eb-407f-912b-880916a887fc"
+properties = {
+"index": 0,
+"mode": 1,
+"values": Array[int]([8, 0, 8, 23])
+}
+position = Vector2(1100, 1680)
+node_size = Vector2(398, 475.00073)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_d1j0e"]
+script = ExtResource("5")
+id = "2f027295-5e66-4261-bd79-e3220f8cc0ad"
+type = "5ddde04c-6e4a-469b-bca3-9db67736dbb5"
+properties = {
+"const_brush": 0,
+"const_x": 0,
+"const_y": 0
+}
+position = Vector2(2280, 760)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_7v8jc"]
+script = ExtResource("5")
+id = "990074f7-490b-46e9-b2ca-2b68f4c4cc9f"
+type = "d7885d0e-2af7-41b0-b7e9-b6bbab31fa86"
+properties = {
+"end": 4,
+"start": 0,
+"step": 1
+}
+position = Vector2(700, 760)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_pkhrx"]
+script = ExtResource("5")
+id = "fbcb9263-9f9f-4282-9c37-17e342d63360"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Place the brushes in the corners of the room. Each entry in the \"corners\" array variable is the index of a brush to place in the NW, NE, SE, SW corner respectively, a -1 in the variable means don't place a brush there. Set these values in the location properties dialog in the map editor.
+
+The two \"Select\" nodes are the X and Y coordinates for the side brushes, if you change the brush size or room size, adjust these accordingly. i.e. NW is 0, 0, SW is 0, 16"
+}
+position = Vector2(580, -1500)
+node_size = Vector2(1438.1819, 354.5454)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_3nixi"]
+script = ExtResource("5")
+id = "03451937-6487-4d66-bed6-e6a087ea24df"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Place the brushes in the corners of the room. Each entry in the \"corners\" array variable is the index of a brush to place in the NW, NE, SE, SW cornder respectively, a -1 in the variable means don't place a brush there. Set these values in the location properties dialog in the map editor."
+}
+position = Vector2(1622.0035, 903.3046)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_48dqh"]
+script = ExtResource("5")
+id = "8f507bc8-d964-44ea-9b6a-06766d75e5fc"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Place the brushes on the sides of the room. Each entry in the \"sides\" array variable is the index of a brush to place in the W, N, E, S side respectively, a -1 in the variable means don't place a brush there. Set these values in the location properties dialog in the map editor.
+
+The two \"Select\" nodes are the X and Y coordinates for the side brushes, if you change the brush size or room size, adjust these accordingly."
+}
+position = Vector2(960, 400)
+node_size = Vector2(1252.7273, 343.63635)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ewc0h"]
+script = ExtResource("7")
+name = "corners"
+type = 2
+index = 0
+length = 4
+initialised = true
+
+[sub_resource type="Resource" id="Resource_x17ys"]
+script = ExtResource("7")
+name = "sides"
+type = 2
+index = 0
+length = 4
+initialised = true
+
+[sub_resource type="Resource" id="Resource_vbsl8"]
+script = ExtResource("6")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("7")]([SubResource("Resource_ewc0h"), SubResource("Resource_x17ys")])
+nodes = {
+"03451937-6487-4d66-bed6-e6a087ea24df": SubResource("Resource_3nixi"),
+"183a5818-d7d2-4747-a177-a149b3555c0c": SubResource("Resource_8j6im"),
+"1ead4f4d-1ee8-4e07-8f65-7b224ea6a52f": SubResource("Resource_reao2"),
+"2cd6beee-4f76-4dcb-9267-08e66b9e0911": SubResource("Resource_3v8dp"),
+"2f027295-5e66-4261-bd79-e3220f8cc0ad": SubResource("Resource_d1j0e"),
+"2fe85b34-d16d-4044-93d2-6be5f268d952": SubResource("Resource_6juv3"),
+"800aa342-57e9-4371-b84f-7344d16e0192": SubResource("Resource_uvbk1"),
+"8f507bc8-d964-44ea-9b6a-06766d75e5fc": SubResource("Resource_48dqh"),
+"990074f7-490b-46e9-b2ca-2b68f4c4cc9f": SubResource("Resource_7v8jc"),
+"abad9103-7108-43e7-8628-3c613f8919f5": SubResource("Resource_e5oom"),
+"bd2b5759-181f-4316-b0f2-aa8824a5af19": SubResource("Resource_13fg3"),
+"c13ca8c1-275f-449b-9310-c95bfe4b4fd0": SubResource("Resource_11t8t"),
+"c1a35489-c3b7-4f3d-851f-a0baabb51710": SubResource("Resource_xhhty"),
+"ca12c31e-9e26-49c9-9411-1b07386a392a": SubResource("Resource_ot0d4"),
+"dbbe8dfd-8c5e-463b-8b29-53da791e437e": SubResource("Resource_bcpsu"),
+"fbcb9263-9f9f-4282-9c37-17e342d63360": SubResource("Resource_pkhrx")
+}
+connections = Array[ExtResource("3")]([SubResource("Resource_vtgm3"), SubResource("Resource_uvtjd"), SubResource("Resource_y77l3"), SubResource("Resource_x0doc"), SubResource("Resource_ubx4b"), SubResource("Resource_fhfgm"), SubResource("Resource_njt5u"), SubResource("Resource_gsf66"), SubResource("Resource_shaix"), SubResource("Resource_knv2f"), SubResource("Resource_bvj60"), SubResource("Resource_yg3cj"), SubResource("Resource_vmldx"), SubResource("Resource_6g6eg"), SubResource("Resource_0qmxg"), SubResource("Resource_krwcs"), SubResource("Resource_6j1g0"), SubResource("Resource_ytfq6"), SubResource("Resource_n4u1r"), SubResource("Resource_wfv0x")])
+frames = Array[ExtResource("4")]([])
+inputs = Array[String]([])
+outputs = Array[String]([])
+tabs = Array[Dictionary]([])
+main_tab = {
+"offset": Vector2(-87.74225, -777.3068),
+"zoom": 0.37565723
+}
+
+[sub_resource type="Resource" id="Resource_m4vnm"]
+script = ExtResource("9")
+value = [0, 0, 0, 0]
+initial_value = Array[int]([0, 1, 2, 3])
+
+[sub_resource type="Resource" id="Resource_07okx"]
+script = ExtResource("9")
+value = [0, 0, 0, 0]
+initial_value = Array[int]([5, 4, 7, 6])
+
+[sub_resource type="Resource" id="Resource_613e7"]
+script = ExtResource("8")
+declaration = SubResource("Resource_vbsl8")
+variable_definitions = Dictionary[ExtResource("7"), ExtResource("9")]({
+SubResource("Resource_ewc0h"): SubResource("Resource_m4vnm"),
+SubResource("Resource_x17ys"): SubResource("Resource_07okx")
+})
+temporary_variables = Array[ExtResource("9")]([])
+
+[sub_resource type="Resource" id="Resource_hsc2s"]
+script = ExtResource("14")
+map_name = "unnamed"
+cells = {}
+attrs = {}
+brushes = {}
+brushes_list = Array[ExtResource("13")]([])
+
+[sub_resource type="Resource" id="Resource_wbwt5"]
+script = ExtResource("16")
+room_name = "simple room"
+map = SubResource("Resource_hsc2s")
+object_refs = Array[ExtResource("2")]([])
+markers = Array[ExtResource("15")]([])
+room_logic = SubResource("Resource_vbsl8")
+
+[sub_resource type="Resource" id="Resource_8d0j1"]
+script = ExtResource("12")
+room = SubResource("Resource_wbwt5")
+room_ref_name = "room 1"
+pos = Vector2i(0, 0)
+props = {}
+ink_colour = 7
+paper_colour = 0
+var_array = []
+def_var_array = []
+logic_definition = SubResource("Resource_613e7")
+
+[sub_resource type="Resource" id="Resource_rwcxj"]
+script = ExtResource("9")
+value = [0, 0, 0, 0]
+initial_value = Array[int]([0, 1, 2, 3])
+
+[sub_resource type="Resource" id="Resource_cfhxs"]
+script = ExtResource("9")
+value = [0, 0, 0, 0]
+initial_value = Array[int]([5, 6, 5, 4])
+
+[sub_resource type="Resource" id="Resource_gm4dg"]
+script = ExtResource("8")
+declaration = SubResource("Resource_vbsl8")
+variable_definitions = Dictionary[ExtResource("7"), ExtResource("9")]({
+SubResource("Resource_ewc0h"): SubResource("Resource_rwcxj"),
+SubResource("Resource_x17ys"): SubResource("Resource_cfhxs")
+})
+temporary_variables = Array[ExtResource("9")]([])
+
+[sub_resource type="Resource" id="Resource_iu71r"]
+script = ExtResource("12")
+room = SubResource("Resource_wbwt5")
+room_ref_name = "room 2"
+pos = Vector2i(0, 192)
+props = {}
+ink_colour = 7
+paper_colour = 0
+var_array = []
+def_var_array = []
+logic_definition = SubResource("Resource_gm4dg")
+
+[sub_resource type="Resource" id="Resource_oq822"]
+script = ExtResource("9")
+value = [0, 0, 0, 0]
+initial_value = Array[int]([0, 1, 2, 3])
+
+[sub_resource type="Resource" id="Resource_yt8rs"]
+script = ExtResource("9")
+value = [0, 0, 0, 0]
+initial_value = Array[int]([7, 4, 5, 4])
+
+[sub_resource type="Resource" id="Resource_soltp"]
+script = ExtResource("8")
+declaration = SubResource("Resource_vbsl8")
+variable_definitions = Dictionary[ExtResource("7"), ExtResource("9")]({
+SubResource("Resource_ewc0h"): SubResource("Resource_oq822"),
+SubResource("Resource_x17ys"): SubResource("Resource_yt8rs")
+})
+temporary_variables = Array[ExtResource("9")]([])
+
+[sub_resource type="Resource" id="Resource_11dng"]
+script = ExtResource("12")
+room = SubResource("Resource_wbwt5")
+room_ref_name = "room 3"
+pos = Vector2i(192, 0)
+props = {}
+ink_colour = 7
+paper_colour = 0
+var_array = []
+def_var_array = []
+logic_definition = SubResource("Resource_soltp")
+
+[sub_resource type="Resource" id="Resource_r3ltg"]
+script = ExtResource("17")
+rooms = Array[ExtResource("12")]([SubResource("Resource_8d0j1"), SubResource("Resource_iu71r"), SubResource("Resource_11dng")])
+object_refs = Array[ExtResource("2")]([SubResource("Resource_h4wp8")])
+start_location = 0
+
+[sub_resource type="Resource" id="Resource_hvkwg"]
+script = ExtResource("6")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("7")]([])
+nodes = {}
+connections = Array[ExtResource("3")]([])
+frames = Array[ExtResource("4")]([])
+inputs = Array[String]([])
+outputs = Array[String]([])
+tabs = Array[Dictionary]([])
+main_tab = {}
+
+[sub_resource type="Resource" id="Resource_qkdcm"]
+script = ExtResource("8")
+declaration = SubResource("Resource_hvkwg")
+variable_definitions = Dictionary[ExtResource("7"), ExtResource("9")]({})
+temporary_variables = Array[ExtResource("9")]([])
+metadata/_custom_type_script = "uid://d3sgme8tcrsmy"
+
+[sub_resource type="Resource" id="Resource_oe7tb"]
+script = ExtResource("6")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("7")]([])
+nodes = {}
+connections = Array[ExtResource("3")]([])
+frames = Array[ExtResource("4")]([])
+inputs = Array[String]([])
+outputs = Array[String]([])
+tabs = Array[Dictionary]([])
+main_tab = {}
+metadata/_custom_type_script = "uid://cx1khln4eb0rb"
+
+[sub_resource type="Resource" id="Resource_rknvu"]
+script = ExtResource("8")
+declaration = SubResource("Resource_oe7tb")
+variable_definitions = Dictionary[ExtResource("7"), ExtResource("9")]({})
+temporary_variables = Array[ExtResource("9")]([])
+metadata/_custom_type_script = "uid://d3sgme8tcrsmy"
+
+[sub_resource type="Resource" id="Resource_3rjlj"]
+script = ExtResource("14")
+map_name = "unnamed"
+cells = {}
+attrs = {}
+brushes = {}
+brushes_list = Array[ExtResource("13")]([])
+metadata/_custom_type_script = "uid://bstlhmjgmke7a"
+
+[sub_resource type="Resource" id="Resource_f4ul4"]
+script = ExtResource("18")
+screen_name = "Default"
+is_game_screen = true
+window_position = Vector2i(0, 0)
+instruments = Array[ExtResource("19")]([])
+screen_logic = SubResource("Resource_oe7tb")
+background_colour = 0
+ink_colour = 7
+properties = {
+"paper_colour": 4
+}
+var_array = []
+def_var_array = []
+logic_definition = SubResource("Resource_rknvu")
+map = SubResource("Resource_3rjlj")
+
+[sub_resource type="Resource" id="Resource_2eind"]
+script = ExtResource("21")
+type = 1
+frames = 20
+frame_length = 50
+pitch = 2000
+pitch_slide = -50
+duty = 128
+duty_slide = 0
+noise_pitch = 100
+noise_pitch_slide = 0
+
+[sub_resource type="Resource" id="Resource_h5due"]
+script = ExtResource("22")
+fx_name = "Fire"
+blocks = Array[ExtResource("21")]([SubResource("Resource_2eind")])
+
+[sub_resource type="Resource" id="Resource_wnpwt"]
+script = ExtResource("11")
+sheet_name = "Main"
+num_sprites = 0
+num_layers = 2
+sprite_width = 16
+sprite_height = 16
+num_pixels_per_sprite = 256
+sprite_data = []
+sprite_properties = Array[Dictionary]([])
+
+[sub_resource type="Resource" id="Resource_qm1oa"]
+script = ExtResource("11")
+sheet_name = ""
+num_sprites = 1
+num_layers = 1
+sprite_width = 8
+sprite_height = 8
+num_pixels_per_sprite = 64
+sprite_data = [[Array[int]([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])]]
+sprite_properties = Array[Dictionary]([{
+"collision": 15,
+"frame_count": 0.0,
+"ink_colour": 1,
+"rate": 0.0,
+"type": 0.0
+}])
+
+[resource]
+script = ExtResource("20")
+major_version = -1
+minor_version = -1
+build_version = -1
+window = Rect2i(0, 0, 192, 192)
+format_version_string = "0.1"
+sprite_sheets = Array[ExtResource("11")]([SubResource("Resource_wnpwt"), SubResource("Resource_l6vqa")])
+tile_sheet = SubResource("Resource_qm1oa")
+objects = Array[ExtResource("10")]([SubResource("Resource_1oxks")])
+graph_resource = SubResource("Resource_hvkwg")
+logic_definition = SubResource("Resource_qkdcm")
+global_variables = []
+rooms = Array[ExtResource("16")]([SubResource("Resource_wbwt5")])
+game_map = SubResource("Resource_r3ltg")
+screens = Array[ExtResource("18")]([SubResource("Resource_f4ul4")])
+initial_screen = 0
+text_data = []
+brushes = Array[ExtResource("1")]([SubResource("Resource_otrdd"), SubResource("Resource_3v414"), SubResource("Resource_yep1v"), SubResource("Resource_sfowi"), SubResource("Resource_1l4g5"), SubResource("Resource_hdi2x"), SubResource("Resource_5ogxn"), SubResource("Resource_belkm")])
+sounds = {
+"beep_fx": [SubResource("Resource_h5due")]
+}
+images = {}
+breakpoints = {}
+properties = {}
+max_dynamic_objects = 0
+subgraphs = Array[ExtResource("23")]([])
+controller_keycodes = Array[int]([512, 256, 1281, 1280, 1792])
+max_animated_tiles = 10
+throttle = 50
+max_tracked_intersections = 10

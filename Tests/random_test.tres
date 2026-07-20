@@ -1,14 +1,18 @@
-[gd_resource type="Resource" script_class="IB_GT_GameData" load_steps=43 format=3]
+[gd_resource type="Resource" script_class="IB_GT_GameData" format=3]
 
 [ext_resource type="Script" path="res://brush.gd" id="1_hntpi"]
 [ext_resource type="Script" path="res://object_ref.gd" id="2_a6qdw"]
 [ext_resource type="Script" path="res://room_ref.gd" id="3_5irme"]
 [ext_resource type="Script" path="res://map.gd" id="4_g7lir"]
 [ext_resource type="Script" path="res://marker.gd" id="5_ms5t5"]
+[ext_resource type="Script" path="res://logic_frame.gd" id="5_n7om2"]
 [ext_resource type="Script" path="res://logic_connection.gd" id="6_wy0e8"]
 [ext_resource type="Script" path="res://logic_graph.gd" id="7_42k8x"]
 [ext_resource type="Script" path="res://logic_variable.gd" id="8_co7jq"]
+[ext_resource type="Script" path="res://logic_definition.gd" id="8_pni4f"]
 [ext_resource type="Script" path="res://room.gd" id="9_7lqo3"]
+[ext_resource type="Script" path="res://logic_variable_definition.gd" id="9_ju8vl"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="10_eyn3v"]
 [ext_resource type="Script" path="res://game_map.gd" id="10_tl4rg"]
 [ext_resource type="Script" path="res://object.gd" id="11_2sm2p"]
 [ext_resource type="Script" path="res://logic_node.gd" id="12_hi4p4"]
@@ -16,10 +20,17 @@
 [ext_resource type="Script" path="res://screen.gd" id="14_lateu"]
 [ext_resource type="Script" path="res://instrument.gd" id="15_qp2vf"]
 [ext_resource type="Script" path="res://game_data.gd" id="16_pvjfo"]
+[ext_resource type="Script" path="res://sub_graph.gd" id="21_p5tuq"]
+
+[sub_resource type="Resource" id="Resource_tvsee"]
+script = ExtResource("7_42k8x")
+
+[sub_resource type="Resource" id="Resource_oirqw"]
+script = ExtResource("8_pni4f")
+declaration = SubResource("Resource_tvsee")
 
 [sub_resource type="Resource" id="Resource_2vbnw"]
 script = ExtResource("4_g7lir")
-map_name = "unnamed"
 cells = {
 Vector2i(4, 4): 0,
 Vector2i(4, 5): 0,
@@ -51,18 +62,13 @@ Vector2i(27, 17): 0,
 Vector2i(27, 18): 0,
 Vector2i(27, 19): 0
 }
-attrs = {}
-brushes = {}
 
 [sub_resource type="Resource" id="Resource_7v4ok"]
 script = ExtResource("6_wy0e8")
 from_node = "9f332b1a-a0ce-4e21-b785-9cdc7f92d2b5"
 to_node = "bb16c609-9c1f-4484-b423-c15057585218"
-from_port = 0
 from_port_name = "flow_out"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_n3j5a"]
 script = ExtResource("6_wy0e8")
@@ -78,11 +84,8 @@ type = 1
 script = ExtResource("6_wy0e8")
 from_node = "bb16c609-9c1f-4484-b423-c15057585218"
 to_node = "fe6c9365-eb89-4c92-bfb5-3c72eb27fd89"
-from_port = 0
 from_port_name = "true_flow"
-to_port = 0
 to_port_name = "flow_in"
-type = 0
 
 [sub_resource type="Resource" id="Resource_jcvpm"]
 script = ExtResource("6_wy0e8")
@@ -98,9 +101,7 @@ type = 1
 script = ExtResource("6_wy0e8")
 from_node = "4609b876-bbba-4b1e-9f5d-8375c9e70d1c"
 to_node = "75432637-14bc-4774-9f8a-1dd741fbc82e"
-from_port = 0
 from_port_name = "value"
-to_port = 0
 to_port_name = "a_val"
 type = 1
 
@@ -108,7 +109,6 @@ type = 1
 script = ExtResource("6_wy0e8")
 from_node = "75432637-14bc-4774-9f8a-1dd741fbc82e"
 to_node = "fe6c9365-eb89-4c92-bfb5-3c72eb27fd89"
-from_port = 0
 from_port_name = "result"
 to_port = 2
 to_port_name = "x"
@@ -118,20 +118,17 @@ type = 1
 script = ExtResource("12_hi4p4")
 id = "053ffa8d-b6db-4159-bd27-2e9f55798c08"
 type = "dbdcce8d-d479-45dd-93d0-fcb65460bfa7"
-properties = {}
 position = Vector2(240, 780)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_cq6mt"]
 script = ExtResource("12_hi4p4")
 id = "4609b876-bbba-4b1e-9f5d-8375c9e70d1c"
 type = "f44a6ae6-69f1-4d1a-9afa-3a676f247ba4"
 properties = {
-"max": 26,
-"min": 6
+"max": 25,
+"min": 5
 }
 position = Vector2(280, 480)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_w28lo"]
 script = ExtResource("12_hi4p4")
@@ -145,7 +142,6 @@ properties = {
 "up": 0
 }
 position = Vector2(-420, 360)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_rm8pu"]
 script = ExtResource("12_hi4p4")
@@ -156,7 +152,6 @@ properties = {
 "operator": 2
 }
 position = Vector2(740, 260)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_qdatr"]
 script = ExtResource("12_hi4p4")
@@ -166,7 +161,6 @@ properties = {
 "order": 0
 }
 position = Vector2(-280, 80)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_8vcwt"]
 script = ExtResource("12_hi4p4")
@@ -177,7 +171,6 @@ properties = {
 "const_opb": 1
 }
 position = Vector2(180, 120)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_26opw"]
 script = ExtResource("12_hi4p4")
@@ -188,12 +181,9 @@ properties = {
 "const_y": 0
 }
 position = Vector2(1340, 140)
-node_size = Vector2(0, 0)
 
 [sub_resource type="Resource" id="Resource_1t0w1"]
 script = ExtResource("7_42k8x")
-graph_name = "Graph"
-variables = Array[ExtResource("8_co7jq")]([])
 nodes = {
 "053ffa8d-b6db-4159-bd27-2e9f55798c08": SubResource("Resource_evk3v"),
 "4609b876-bbba-4b1e-9f5d-8375c9e70d1c": SubResource("Resource_cq6mt"),
@@ -204,7 +194,14 @@ nodes = {
 "fe6c9365-eb89-4c92-bfb5-3c72eb27fd89": SubResource("Resource_26opw")
 }
 connections = Array[ExtResource("6_wy0e8")]([SubResource("Resource_7v4ok"), SubResource("Resource_n3j5a"), SubResource("Resource_siehj"), SubResource("Resource_jcvpm"), SubResource("Resource_ouacp"), SubResource("Resource_eqbpu")])
-logic_container = null
+main_tab = {
+"offset": Vector2(-212.50381, -96.30646),
+"zoom": 0.55
+}
+
+[sub_resource type="Resource" id="Resource_d7igo"]
+script = ExtResource("8_pni4f")
+declaration = SubResource("Resource_1t0w1")
 
 [sub_resource type="Resource" id="Resource_vh5fk"]
 script = ExtResource("13_x64r7")
@@ -220,42 +217,28 @@ sprite_properties = Array[Dictionary]([{}, {}, {}, {}, {}, {}, {}, {}, {}])
 [sub_resource type="Resource" id="Resource_3myur"]
 script = ExtResource("11_2sm2p")
 object_name = "Jumpy"
-animation_frames = Array[int]([])
 animations = [[0]]
 sprite_sheet = SubResource("Resource_vh5fk")
 object_logic = SubResource("Resource_1t0w1")
-draw_mode = 0
-num_dynamic = 0
-single_colour = -1
 
 [sub_resource type="Resource" id="Resource_k1y80"]
 script = ExtResource("2_a6qdw")
 object = SubResource("Resource_3myur")
 object_ref_name = "Jumpy"
 initial_pos = Vector2i(116, 77)
-flags = {}
-instance_variables = {}
-var_array = []
-timeline_animations = {}
-timeline_anim_array = []
+flags = {
+"active": true,
+"visible": true
+}
+logic_definition = SubResource("Resource_d7igo")
 current_animation = 0
-current_frame = 0
-is_global = false
-animation_rate = 10
-
-[sub_resource type="Resource" id="Resource_tvsee"]
-script = ExtResource("7_42k8x")
-graph_name = "Graph"
-variables = Array[ExtResource("8_co7jq")]([])
-nodes = {}
-connections = Array[ExtResource("6_wy0e8")]([])
+initial_animation = 0
 
 [sub_resource type="Resource" id="Resource_bl0fh"]
 script = ExtResource("9_7lqo3")
 room_name = "new room"
 map = SubResource("Resource_2vbnw")
 object_refs = Array[ExtResource("2_a6qdw")]([SubResource("Resource_k1y80")])
-markers = Array[ExtResource("5_ms5t5")]([])
 room_logic = SubResource("Resource_tvsee")
 
 [sub_resource type="Resource" id="Resource_fh8t2"]
@@ -263,48 +246,52 @@ script = ExtResource("3_5irme")
 room = SubResource("Resource_bl0fh")
 room_ref_name = "new room"
 pos = Vector2i(176, 104)
-ink_colour = 7
-paper_colour = 0
-var_array = []
+props = {
+"ink_colour": 7,
+"paper_colour": 0
+}
+ink_colour = -1
+paper_colour = -1
+logic_definition = SubResource("Resource_oirqw")
 
 [sub_resource type="Resource" id="Resource_r3ltg"]
 script = ExtResource("10_tl4rg")
 rooms = Array[ExtResource("3_5irme")]([SubResource("Resource_fh8t2")])
-object_refs = Array[ExtResource("2_a6qdw")]([])
 
 [sub_resource type="Resource" id="Resource_hvkwg"]
 script = ExtResource("7_42k8x")
-graph_name = "Graph"
-variables = Array[ExtResource("8_co7jq")]([])
-nodes = {}
-connections = Array[ExtResource("6_wy0e8")]([])
+
+[sub_resource type="Resource" id="Resource_0fqlm"]
+script = ExtResource("8_pni4f")
+declaration = SubResource("Resource_hvkwg")
 
 [sub_resource type="Resource" id="Resource_choa6"]
 script = ExtResource("7_42k8x")
-graph_name = "Graph"
-variables = Array[ExtResource("8_co7jq")]([])
-nodes = {}
-connections = Array[ExtResource("6_wy0e8")]([])
+
+[sub_resource type="Resource" id="Resource_gmiwu"]
+script = ExtResource("8_pni4f")
+declaration = SubResource("Resource_choa6")
+
+[sub_resource type="Resource" id="Resource_7woi0"]
+script = ExtResource("4_g7lir")
 
 [sub_resource type="Resource" id="Resource_f4ul4"]
 script = ExtResource("14_lateu")
 screen_name = "Default"
 is_game_screen = true
-window_position = Vector2i(0, 0)
-instruments = Array[ExtResource("15_qp2vf")]([])
 screen_logic = SubResource("Resource_choa6")
-background_colour = 0
-ink_colour = 7
-properties = {}
-var_array = []
+background_colour = -1
+ink_colour = -1
+properties = {
+"ink_colour": 7,
+"paper_colour": 0
+}
+logic_definition = SubResource("Resource_gmiwu")
+map = SubResource("Resource_7woi0")
 
 [sub_resource type="Resource" id="Resource_qm1oa"]
 script = ExtResource("13_x64r7")
-sheet_name = ""
 num_sprites = 1
-num_layers = 1
-sprite_width = 8
-sprite_height = 8
 num_pixels_per_sprite = 64
 sprite_data = [[Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0])]]
 sprite_properties = Array[Dictionary]([{}])
@@ -312,18 +299,15 @@ sprite_properties = Array[Dictionary]([{}])
 [resource]
 script = ExtResource("16_pvjfo")
 major_version = 0
-minor_version = 0
-build_version = 61
+minor_version = 1
+build_version = 4
 window = Rect2i(0, 0, 256, 192)
 format_version_string = "0.1"
 sprite_sheets = Array[ExtResource("13_x64r7")]([SubResource("Resource_vh5fk")])
 tile_sheet = SubResource("Resource_qm1oa")
 objects = Array[ExtResource("11_2sm2p")]([SubResource("Resource_3myur")])
 graph_resource = SubResource("Resource_hvkwg")
-global_variables = Array[int]([])
+logic_definition = SubResource("Resource_0fqlm")
 rooms = Array[ExtResource("9_7lqo3")]([SubResource("Resource_bl0fh")])
 game_map = SubResource("Resource_r3ltg")
 screens = Array[ExtResource("14_lateu")]([SubResource("Resource_f4ul4")])
-initial_screen = 0
-text_data = []
-brushes = Array[ExtResource("1_hntpi")]([])

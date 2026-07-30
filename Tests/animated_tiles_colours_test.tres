@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="IB_GT_GameData" format=3]
+
+[ext_resource type="Script" path="res://brush.gd" id="1_06ov2"]
+[ext_resource type="Script" path="res://object_ref.gd" id="2_2xc8x"]
+[ext_resource type="Script" path="res://room_ref.gd" id="3_ye8lr"]
+[ext_resource type="Script" path="res://game_map.gd" id="4_2xbh5"]
+[ext_resource type="Script" path="res://logic_connection.gd" id="5_pan43"]
+[ext_resource type="Script" path="res://logic_frame.gd" id="6_4nqq2"]
+[ext_resource type="Script" path="res://logic_graph.gd" id="7_7iqwv"]
+[ext_resource type="Script" path="res://logic_variable.gd" id="8_qtfsj"]
+[ext_resource type="Script" path="res://logic_definition.gd" id="9_led1p"]
+[ext_resource type="Script" path="res://logic_variable_definition.gd" id="10_5v5mo"]
+[ext_resource type="Script" path="res://object.gd" id="11_45qmb"]
+[ext_resource type="Script" path="res://room.gd" id="12_2dwyk"]
+[ext_resource type="Script" path="res://screen.gd" id="13_d465g"]
+[ext_resource type="Script" path="res://instrument.gd" id="14_dcdbp"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="15_qoxyi"]
+[ext_resource type="Script" path="res://map.gd" id="16_x54yd"]
+[ext_resource type="Script" path="res://game_data.gd" id="17_e8bgd"]
+[ext_resource type="Script" path="res://beep_fx_block.gd" id="18_od4lu"]
+[ext_resource type="Script" path="res://beep_fx.gd" id="19_vevhr"]
+[ext_resource type="Script" path="res://sprite_sheet.gd" id="20_g0mek"]
+[ext_resource type="Script" path="res://sub_graph.gd" id="21_5uck8"]
+
+[sub_resource type="Resource" id="Resource_r3ltg"]
+script = ExtResource("4_2xbh5")
+
+[sub_resource type="Resource" id="Resource_hvkwg"]
+script = ExtResource("7_7iqwv")
+
+[sub_resource type="Resource" id="Resource_qkdcm"]
+script = ExtResource("9_led1p")
+declaration = SubResource("Resource_hvkwg")
+metadata/_custom_type_script = "uid://d3sgme8tcrsmy"
+
+[sub_resource type="Resource" id="Resource_oe7tb"]
+script = ExtResource("7_7iqwv")
+metadata/_custom_type_script = "uid://cx1khln4eb0rb"
+
+[sub_resource type="Resource" id="Resource_rknvu"]
+script = ExtResource("9_led1p")
+declaration = SubResource("Resource_oe7tb")
+metadata/_custom_type_script = "uid://d3sgme8tcrsmy"
+
+[sub_resource type="Resource" id="Resource_3rjlj"]
+script = ExtResource("16_x54yd")
+cells = {
+Vector2i(10, 5): 0,
+Vector2i(12, 5): 2
+}
+metadata/_custom_type_script = "uid://bstlhmjgmke7a"
+
+[sub_resource type="Resource" id="Resource_f4ul4"]
+script = ExtResource("13_d465g")
+screen_name = "Default"
+screen_logic = SubResource("Resource_oe7tb")
+properties = {
+"ink_colour": 4
+}
+logic_definition = SubResource("Resource_rknvu")
+map = SubResource("Resource_3rjlj")
+data_id = &"ebbe5004-d654-4228-90ba-51c8b49be98c"
+
+[sub_resource type="Resource" id="Resource_2eind"]
+script = ExtResource("18_od4lu")
+frames = 20
+pitch = 2000
+pitch_slide = -50
+
+[sub_resource type="Resource" id="Resource_h5due"]
+script = ExtResource("19_vevhr")
+fx_name = "Fire"
+blocks = Array[ExtResource("18_od4lu")]([SubResource("Resource_2eind")])
+
+[sub_resource type="Resource" id="Resource_wnpwt"]
+script = ExtResource("20_g0mek")
+sheet_name = "Main"
+num_layers = 2
+sprite_width = 16
+sprite_height = 16
+num_pixels_per_sprite = 256
+
+[sub_resource type="Resource" id="Resource_qm1oa"]
+script = ExtResource("20_g0mek")
+num_sprites = 4
+num_pixels_per_sprite = 64
+sprite_data = [[Array[int]([1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1])], [Array[int]([1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0])], [Array[int]([0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0])]]
+sprite_properties = Array[Dictionary]([{
+"bright": 0,
+"frame_count": 2.0,
+"ink_colour": 1,
+"rate": 50.0,
+"type": 0.0
+}, {
+"bright": 1,
+"frame_count": 0.0,
+"ink_colour": 1,
+"rate": 0.0,
+"type": 0.0
+}, {
+"frame_count": 2.0,
+"paper_colour": 2,
+"rate": 50.0,
+"type": 0.0
+}, {
+"frame_count": 0.0,
+"paper_colour": 6,
+"rate": 0.0,
+"type": 0.0
+}])
+
+[resource]
+script = ExtResource("17_e8bgd")
+major_version = 0
+minor_version = 1
+build_version = 5
+window = Rect2i(0, 0, 256, 192)
+format_version_string = "0.1"
+sprite_sheets = Array[ExtResource("20_g0mek")]([SubResource("Resource_wnpwt")])
+tile_sheet = SubResource("Resource_qm1oa")
+graph_resource = SubResource("Resource_hvkwg")
+logic_definition = SubResource("Resource_qkdcm")
+game_map = SubResource("Resource_r3ltg")
+screens = Array[ExtResource("13_d465g")]([SubResource("Resource_f4ul4")])
+sounds = {
+"beep_fx": [SubResource("Resource_h5due")]
+}
+max_dynamic_objects = 0
+max_animated_tiles = 12

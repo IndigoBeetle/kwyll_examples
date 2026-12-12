@@ -1,0 +1,3223 @@
+[gd_resource type="Resource" script_class="IB_GT_GameData" format=3]
+
+[ext_resource type="Script" path="res://brush.gd" id="1"]
+[ext_resource type="Script" path="res://object_ref.gd" id="2"]
+[ext_resource type="Script" path="res://room_ref.gd" id="3"]
+[ext_resource type="Script" path="res://game_map.gd" id="4"]
+[ext_resource type="Script" path="res://logic_connection.gd" id="5"]
+[ext_resource type="Script" path="res://logic_frame.gd" id="6"]
+[ext_resource type="Script" path="res://logic_node.gd" id="7"]
+[ext_resource type="Script" path="res://logic_graph.gd" id="8"]
+[ext_resource type="Script" path="res://logic_variable.gd" id="9"]
+[ext_resource type="Script" path="res://logic_definition.gd" id="10"]
+[ext_resource type="Script" path="res://logic_variable_definition.gd" id="11"]
+[ext_resource type="Script" path="res://object.gd" id="12"]
+[ext_resource type="Script" path="res://room.gd" id="13"]
+[ext_resource type="Script" path="res://screen.gd" id="14"]
+[ext_resource type="Script" path="res://instrument.gd" id="15"]
+[ext_resource type="Script" path="res://data_structures/data_ref.gd" id="16"]
+[ext_resource type="Script" path="res://sub_graph.gd" id="17"]
+[ext_resource type="Script" path="res://paste_brush.gd" id="18"]
+[ext_resource type="Script" path="res://map.gd" id="19"]
+[ext_resource type="Script" path="res://game_data.gd" id="20"]
+[ext_resource type="Script" path="res://beep_fx_block.gd" id="21"]
+[ext_resource type="Script" path="res://beep_fx.gd" id="22"]
+[ext_resource type="Script" path="res://sprite_sheet.gd" id="23"]
+
+[sub_resource type="Resource" id="Resource_r3ltg"]
+script = ExtResource("4")
+rooms = Array[ExtResource("3")]([])
+object_refs = Array[ExtResource("2")]([])
+start_location = 0
+
+[sub_resource type="Resource" id="Resource_tic3u"]
+script = ExtResource("5")
+from_node = "5182eb57-4a39-43e9-8600-211b84a622b2"
+to_node = "db933200-e805-46d5-b9b5-eed74905f967"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_cjxtr"]
+script = ExtResource("5")
+from_node = "db933200-e805-46d5-b9b5-eed74905f967"
+to_node = "26a36b8c-e957-44d9-a6f8-2560e1600912"
+from_port = 0
+from_port_name = "flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_2vk3q"]
+script = ExtResource("5")
+from_node = "26a36b8c-e957-44d9-a6f8-2560e1600912"
+to_node = "06d68bd2-d627-45be-be7a-5b8ff160edf8"
+from_port = 0
+from_port_name = "flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_r6mmu"]
+script = ExtResource("5")
+from_node = "06d68bd2-d627-45be-be7a-5b8ff160edf8"
+to_node = "b6162685-c434-4e55-b9cf-8b572edfd985"
+from_port = 0
+from_port_name = "flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_k38es"]
+script = ExtResource("5")
+from_node = "b6162685-c434-4e55-b9cf-8b572edfd985"
+to_node = "25c9cb1a-f5b0-482e-a97d-bfbd04ef7ed0"
+from_port = 0
+from_port_name = "flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_kv180"]
+script = ExtResource("7")
+id = "5182eb57-4a39-43e9-8600-211b84a622b2"
+type = "7eeabba5-a095-4ea1-9e3a-5c10d352574d"
+properties = {}
+position = Vector2(940, 800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_8flp6"]
+script = ExtResource("7")
+id = "db933200-e805-46d5-b9b5-eed74905f967"
+type = "3cc3fe06-4e80-4d64-8794-f82ce6655857"
+properties = {
+"const": 73,
+"index": 0,
+"variable": 2
+}
+position = Vector2(1300, 800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_65y27"]
+script = ExtResource("7")
+id = "26a36b8c-e957-44d9-a6f8-2560e1600912"
+type = "3cc3fe06-4e80-4d64-8794-f82ce6655857"
+properties = {
+"const": 181,
+"index": 1,
+"variable": 2
+}
+position = Vector2(1720, 800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_cegra"]
+script = ExtResource("7")
+id = "06d68bd2-d627-45be-be7a-5b8ff160edf8"
+type = "3cc3fe06-4e80-4d64-8794-f82ce6655857"
+properties = {
+"const": 47,
+"index": 2,
+"variable": 2
+}
+position = Vector2(2180, 800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_6yc2u"]
+script = ExtResource("7")
+id = "b6162685-c434-4e55-b9cf-8b572edfd985"
+type = "3cc3fe06-4e80-4d64-8794-f82ce6655857"
+properties = {
+"const": 229,
+"index": 3,
+"variable": 2
+}
+position = Vector2(2660, 800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_2arq0"]
+script = ExtResource("7")
+id = "25c9cb1a-f5b0-482e-a97d-bfbd04ef7ed0"
+type = "3cc3fe06-4e80-4d64-8794-f82ce6655857"
+properties = {
+"const": 109,
+"index": 0,
+"variable": 5
+}
+position = Vector2(3060, 800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_dc5ro"]
+script = ExtResource("7")
+id = "335f5c8e-0137-4751-9172-977d7ecf0518"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Set the 4 \"key\" values to any number between 0 and 255 inclusive. Same for the \"m\" value. These are the unique controls that determine the encoding of the value into a string. Don't share them."
+}
+position = Vector2(1320, 400)
+node_size = Vector2(1874, 290)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_1bifo"]
+script = ExtResource("9")
+name = "code_string"
+type = 2
+index = 0
+length = 4
+initialised = false
+
+[sub_resource type="Resource" id="Resource_g6okt"]
+script = ExtResource("9")
+name = "temp"
+type = 2
+index = 0
+length = 0
+initialised = false
+
+[sub_resource type="Resource" id="Resource_oqgc6"]
+script = ExtResource("9")
+name = "key"
+type = 2
+index = 0
+length = 4
+initialised = false
+
+[sub_resource type="Resource" id="Resource_kqdla"]
+script = ExtResource("9")
+name = "left"
+type = 2
+index = 0
+length = 0
+initialised = false
+
+[sub_resource type="Resource" id="Resource_2m1ea"]
+script = ExtResource("9")
+name = "right"
+type = 2
+index = 0
+length = 0
+initialised = false
+
+[sub_resource type="Resource" id="Resource_4lk3u"]
+script = ExtResource("9")
+name = "m"
+type = 2
+index = 0
+length = 0
+initialised = false
+
+[sub_resource type="Resource" id="Resource_hvkwg"]
+script = ExtResource("8")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("9")]([SubResource("Resource_1bifo"), SubResource("Resource_g6okt"), SubResource("Resource_oqgc6"), SubResource("Resource_kqdla"), SubResource("Resource_2m1ea"), SubResource("Resource_4lk3u")])
+nodes = {
+"06d68bd2-d627-45be-be7a-5b8ff160edf8": SubResource("Resource_cegra"),
+"25c9cb1a-f5b0-482e-a97d-bfbd04ef7ed0": SubResource("Resource_2arq0"),
+"26a36b8c-e957-44d9-a6f8-2560e1600912": SubResource("Resource_65y27"),
+"335f5c8e-0137-4751-9172-977d7ecf0518": SubResource("Resource_dc5ro"),
+"5182eb57-4a39-43e9-8600-211b84a622b2": SubResource("Resource_kv180"),
+"b6162685-c434-4e55-b9cf-8b572edfd985": SubResource("Resource_6yc2u"),
+"db933200-e805-46d5-b9b5-eed74905f967": SubResource("Resource_8flp6")
+}
+connections = Array[ExtResource("5")]([SubResource("Resource_tic3u"), SubResource("Resource_cjxtr"), SubResource("Resource_2vk3q"), SubResource("Resource_r6mmu"), SubResource("Resource_k38es")])
+frames = Array[ExtResource("6")]([])
+inputs = Array[String]([])
+outputs = Array[String]([])
+tabs = Array[Dictionary]([])
+main_tab = {
+"offset": Vector2(206.76166, 1.4121094),
+"zoom": 0.5
+}
+
+[sub_resource type="Resource" id="Resource_2oxw5"]
+script = ExtResource("11")
+value = [0, 0, 0, 0]
+initial_value = [0, 0, 0, 0]
+
+[sub_resource type="Resource" id="Resource_2hfh8"]
+script = ExtResource("11")
+value = [0]
+initial_value = [0]
+
+[sub_resource type="Resource" id="Resource_sqhlm"]
+script = ExtResource("11")
+value = [0, 0, 0, 0]
+initial_value = [0, 0, 0, 0]
+
+[sub_resource type="Resource" id="Resource_diogr"]
+script = ExtResource("11")
+value = [0]
+initial_value = [0]
+
+[sub_resource type="Resource" id="Resource_57nc1"]
+script = ExtResource("11")
+value = [0]
+initial_value = [0]
+
+[sub_resource type="Resource" id="Resource_rsns2"]
+script = ExtResource("11")
+value = [0]
+initial_value = [0]
+
+[sub_resource type="Resource" id="Resource_qkdcm"]
+script = ExtResource("10")
+declaration = SubResource("Resource_hvkwg")
+variable_definitions = Dictionary[ExtResource("9"), ExtResource("11")]({
+SubResource("Resource_1bifo"): SubResource("Resource_2oxw5"),
+SubResource("Resource_g6okt"): SubResource("Resource_2hfh8"),
+SubResource("Resource_oqgc6"): SubResource("Resource_sqhlm"),
+SubResource("Resource_kqdla"): SubResource("Resource_diogr"),
+SubResource("Resource_2m1ea"): SubResource("Resource_57nc1"),
+SubResource("Resource_4lk3u"): SubResource("Resource_rsns2")
+})
+temporary_variables = Array[ExtResource("11")]([])
+metadata/_custom_type_script = "uid://d3sgme8tcrsmy"
+
+[sub_resource type="Resource" id="Resource_50tma"]
+script = ExtResource("15")
+instrument_name = "I0"
+grid_position = Vector2i(88, 72)
+grid_size = Vector2i(8, 8)
+type = 1
+value = 0
+properties = {
+"ink_colour": 4
+}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &"c3348fba-54a3-47e2-a897-8f2b041894ee"
+
+[sub_resource type="Resource" id="Resource_mmrrh"]
+script = ExtResource("15")
+instrument_name = "I1"
+grid_position = Vector2i(96, 72)
+grid_size = Vector2i(8, 8)
+type = 1
+value = 0
+properties = {
+"ink_colour": 4
+}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &""
+
+[sub_resource type="Resource" id="Resource_bd2q4"]
+script = ExtResource("15")
+instrument_name = "I2"
+grid_position = Vector2i(104, 72)
+grid_size = Vector2i(8, 8)
+type = 1
+value = 0
+properties = {
+"ink_colour": 4
+}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &""
+
+[sub_resource type="Resource" id="Resource_1raxq"]
+script = ExtResource("15")
+instrument_name = "I3"
+grid_position = Vector2i(112, 72)
+grid_size = Vector2i(8, 8)
+type = 1
+value = 0
+properties = {
+"ink_colour": 4
+}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &""
+
+[sub_resource type="Resource" id="Resource_0lufo"]
+script = ExtResource("15")
+instrument_name = "InputValue"
+grid_position = Vector2i(80, 16)
+grid_size = Vector2i(48, 8)
+type = 0
+value = 0
+properties = {
+"ink_colour": 3
+}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &"207f8386-5594-41c6-b5a9-479d38d9a098"
+
+[sub_resource type="Resource" id="Resource_ybvn0"]
+script = ExtResource("15")
+instrument_name = "I_left"
+grid_position = Vector2i(80, 32)
+grid_size = Vector2i(24, 8)
+type = 0
+value = 0
+properties = {}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &"138b2768-d53c-42d3-9395-8c8d3361b05d"
+
+[sub_resource type="Resource" id="Resource_71rfm"]
+script = ExtResource("15")
+instrument_name = "Result"
+grid_position = Vector2i(80, 128)
+grid_size = Vector2i(48, 8)
+type = 0
+value = 0
+properties = {
+"ink_colour": 6
+}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &"4fe30322-59e6-468a-b6e6-986b1869f361"
+
+[sub_resource type="Resource" id="Resource_1moqn"]
+script = ExtResource("15")
+instrument_name = "I_right"
+grid_position = Vector2i(112, 32)
+grid_size = Vector2i(24, 8)
+type = 0
+value = 0
+properties = {}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &"5941a16f-e73b-4fbf-bf77-298342823d0f"
+
+[sub_resource type="Resource" id="Resource_ddvk3"]
+script = ExtResource("15")
+instrument_name = "O_left"
+grid_position = Vector2i(80, 112)
+grid_size = Vector2i(24, 8)
+type = 0
+value = 0
+properties = {}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &"399cee7b-1a31-4271-84e2-dc7aa40d6d65"
+
+[sub_resource type="Resource" id="Resource_qtt3f"]
+script = ExtResource("15")
+instrument_name = "O_right"
+grid_position = Vector2i(112, 112)
+grid_size = Vector2i(24, 8)
+type = 0
+value = 0
+properties = {}
+ink_colour = -1
+paper_colour = -1
+ignore_ink_colour = true
+ignore_paper_colour = true
+data_id = &"70341474-154d-486a-9ee1-004fa4f3aa1a"
+
+[sub_resource type="Resource" id="Resource_nfeqk"]
+script = ExtResource("5")
+from_node = "14f07d57-6115-4a71-ac55-63375a11f5c1"
+to_node = "d5db9b5b-97ca-4655-ac17-36ccacc07f27"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_0n3qs"]
+script = ExtResource("5")
+from_node = "5fecde27-d3c0-44da-b11f-583c91f91ba0"
+to_node = "d5db9b5b-97ca-4655-ac17-36ccacc07f27"
+from_port = 0
+from_port_name = "key"
+to_port = 1
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_caeho"]
+script = ExtResource("5")
+from_node = "2b8cd102-b563-4b80-9e0e-9ff046082e27"
+to_node = "542c7709-12cd-40c3-9d3d-5c9ebd550204"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_d4yws"]
+script = ExtResource("5")
+from_node = "d5db9b5b-97ca-4655-ac17-36ccacc07f27"
+to_node = "a05a2184-6716-4d60-baa4-d62262c4614b"
+from_port = 0
+from_port_name = "true_flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_svpo2"]
+script = ExtResource("5")
+from_node = "a05a2184-6716-4d60-baa4-d62262c4614b"
+to_node = "2b8cd102-b563-4b80-9e0e-9ff046082e27"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_insjx"]
+script = ExtResource("5")
+from_node = "a05a2184-6716-4d60-baa4-d62262c4614b"
+to_node = "2b8cd102-b563-4b80-9e0e-9ff046082e27"
+from_port = 1
+from_port_name = "value_out"
+to_port = 2
+to_port_name = "value"
+type = 1
+
+[sub_resource type="Resource" id="Resource_itn1c"]
+script = ExtResource("5")
+from_node = "a05a2184-6716-4d60-baa4-d62262c4614b"
+to_node = "542c7709-12cd-40c3-9d3d-5c9ebd550204"
+from_port = 1
+from_port_name = "value_out"
+to_port = 1
+to_port_name = ""
+type = 1
+
+[sub_resource type="Resource" id="Resource_dipbx"]
+script = ExtResource("5")
+from_node = "542c7709-12cd-40c3-9d3d-5c9ebd550204"
+to_node = "84d7d914-7afc-4877-918f-fe0457ecf660"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_x48a4"]
+script = ExtResource("5")
+from_node = "f4da86a0-adf9-49f7-a584-4d37cdc1f34b"
+to_node = "0f671928-7ab2-4e04-a99c-9c080e24f830"
+from_port = 0
+from_port_name = "flow_body"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_j3lw8"]
+script = ExtResource("5")
+from_node = "f4da86a0-adf9-49f7-a584-4d37cdc1f34b"
+to_node = "0f671928-7ab2-4e04-a99c-9c080e24f830"
+from_port = 1
+from_port_name = "index"
+to_port = 1
+to_port_name = "screen"
+type = 1
+
+[sub_resource type="Resource" id="Resource_6vmoa"]
+script = ExtResource("5")
+from_node = "19c8a040-405d-481a-9e3d-46df42ce2739"
+to_node = "0f671928-7ab2-4e04-a99c-9c080e24f830"
+from_port = 0
+from_port_name = "val"
+to_port = 2
+to_port_name = "value"
+type = 1
+
+[sub_resource type="Resource" id="Resource_rwnvj"]
+script = ExtResource("5")
+from_node = "f4da86a0-adf9-49f7-a584-4d37cdc1f34b"
+to_node = "19c8a040-405d-481a-9e3d-46df42ce2739"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_u0pic"]
+script = ExtResource("5")
+from_node = "6ad272a9-9710-4835-a7d6-45e577f2cec2"
+to_node = "9496fdaf-3ddf-48fc-8055-47a9b9d9dd4b"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_elaoy"]
+script = ExtResource("5")
+from_node = "6ad272a9-9710-4835-a7d6-45e577f2cec2"
+to_node = "9496fdaf-3ddf-48fc-8055-47a9b9d9dd4b"
+from_port = 1
+from_port_name = ""
+to_port = 2
+to_port_name = "value"
+type = 1
+
+[sub_resource type="Resource" id="Resource_202x8"]
+script = ExtResource("5")
+from_node = "e2466e2b-1514-4aca-b043-7b2a9c0c0758"
+to_node = "84d7d914-7afc-4877-918f-fe0457ecf660"
+from_port = 0
+from_port_name = "val"
+to_port = 2
+to_port_name = "value"
+type = 1
+
+[sub_resource type="Resource" id="Resource_r35g2"]
+script = ExtResource("5")
+from_node = "84d7d914-7afc-4877-918f-fe0457ecf660"
+to_node = "22230357-1e6d-4840-9be2-adedd47f5fb4"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_t7cp8"]
+script = ExtResource("5")
+from_node = "87a2bdbf-8c6d-4f79-93bd-8183339dcd8a"
+to_node = "22230357-1e6d-4840-9be2-adedd47f5fb4"
+from_port = 0
+from_port_name = "val"
+to_port = 2
+to_port_name = "value"
+type = 1
+
+[sub_resource type="Resource" id="Resource_v0ssn"]
+script = ExtResource("5")
+from_node = "22230357-1e6d-4840-9be2-adedd47f5fb4"
+to_node = "f4da86a0-adf9-49f7-a584-4d37cdc1f34b"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_7qicq"]
+script = ExtResource("5")
+from_node = "0f671928-7ab2-4e04-a99c-9c080e24f830"
+to_node = "6ad272a9-9710-4835-a7d6-45e577f2cec2"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_hgy4t"]
+script = ExtResource("5")
+from_node = "91a10230-dfc7-48a5-a4d7-05d8af550ed0"
+to_node = "499b4ca7-2937-4179-969c-5a9b0825fe18"
+from_port = 0
+from_port_name = "val"
+to_port = 2
+to_port_name = "value"
+type = 1
+
+[sub_resource type="Resource" id="Resource_ohrsm"]
+script = ExtResource("5")
+from_node = "499b4ca7-2937-4179-969c-5a9b0825fe18"
+to_node = "42dba89d-5947-4433-9d95-d85a04332c24"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_gyjy1"]
+script = ExtResource("5")
+from_node = "c66a2c8f-bb6b-4011-a84c-619e7baa4adc"
+to_node = "42dba89d-5947-4433-9d95-d85a04332c24"
+from_port = 0
+from_port_name = "val"
+to_port = 2
+to_port_name = "value"
+type = 1
+
+[sub_resource type="Resource" id="Resource_fkri4"]
+script = ExtResource("5")
+from_node = "9496fdaf-3ddf-48fc-8055-47a9b9d9dd4b"
+to_node = "499b4ca7-2937-4179-969c-5a9b0825fe18"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_qpkxi"]
+script = ExtResource("5")
+from_node = "4b0beb4f-b261-40f1-8de4-2f0d4114c14d"
+to_node = "a05a2184-6716-4d60-baa4-d62262c4614b"
+from_port = 0
+from_port_name = "value"
+to_port = 1
+to_port_name = "value_in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_moj3j"]
+script = ExtResource("7")
+id = "14f07d57-6115-4a71-ac55-63375a11f5c1"
+type = "ea060114-986d-40b8-8197-fd1408d3d6d3"
+properties = {
+"order": 0,
+"skip": 0
+}
+position = Vector2(460, 420)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_bvaqp"]
+script = ExtResource("7")
+id = "5fecde27-d3c0-44da-b11f-583c91f91ba0"
+type = "8654a6af-d655-4fe2-872b-2fb1fbde9489"
+properties = {
+"button": 32,
+"mode": 3
+}
+position = Vector2(400, 660)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_0sfun"]
+script = ExtResource("7")
+id = "d5db9b5b-97ca-4655-ac17-36ccacc07f27"
+type = "9700ab27-9c03-4439-9aef-c7556a9f204e"
+properties = {
+"comparator": 5,
+"const_opb": 0
+}
+position = Vector2(1000, 420)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_kjnpw"]
+script = ExtResource("16")
+target_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+expected_kind = &"screen"
+
+[sub_resource type="Resource" id="Resource_5emyc"]
+script = ExtResource("16")
+target_id = &"207f8386-5594-41c6-b5a9-479d38d9a098"
+expected_kind = &"instrument"
+
+[sub_resource type="Resource" id="Resource_bwprr"]
+script = ExtResource("7")
+id = "2b8cd102-b563-4b80-9e0e-9ff046082e27"
+type = "b98a814f-27e1-45c6-87df-6fe4688eb51a"
+properties = {
+"instrument": SubResource("Resource_5emyc"),
+"screen": SubResource("Resource_kjnpw"),
+"value": 0
+}
+position = Vector2(2360, 420)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_tlkmu"]
+script = ExtResource("7")
+id = "4b0beb4f-b261-40f1-8de4-2f0d4114c14d"
+type = "f44a6ae6-69f1-4d1a-9afa-3a676f247ba4"
+properties = {
+"max": 32767,
+"min": 0
+}
+position = Vector2(1440, 560)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_5k3by"]
+script = ExtResource("5")
+from_node = "e5bec568-98e4-4fa2-a5dc-551563756af8"
+to_node = "7080ef4b-b783-493f-9ac0-7e4088d2fe5d"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_cc0hh"]
+script = ExtResource("5")
+from_node = "978a7e34-1419-40c1-a1a8-a1a90555d116"
+to_node = "42f15c97-151a-43ad-8e0c-6ba660e65b15"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_wxkib"]
+script = ExtResource("5")
+from_node = "42f15c97-151a-43ad-8e0c-6ba660e65b15"
+to_node = "7080ef4b-b783-493f-9ac0-7e4088d2fe5d"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_jcvqk"]
+script = ExtResource("5")
+from_node = "7080ef4b-b783-493f-9ac0-7e4088d2fe5d"
+to_node = "6629c370-8e71-4e50-a18b-72f9b72b1371"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_v6gru"]
+script = ExtResource("5")
+from_node = "cd004ccd-8eac-4bca-8c98-0830d763c666"
+to_node = "20da54b5-f353-457f-ac9d-23ef2a905dde"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_n1y53"]
+script = ExtResource("5")
+from_node = "20da54b5-f353-457f-ac9d-23ef2a905dde"
+to_node = "1de99ad6-efa5-4ee6-b035-4528aaa3f2c6"
+from_port = 0
+from_port_name = "out"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_3ub80"]
+script = ExtResource("5")
+from_node = "1de99ad6-efa5-4ee6-b035-4528aaa3f2c6"
+to_node = "6629c370-8e71-4e50-a18b-72f9b72b1371"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_cytkn"]
+script = ExtResource("5")
+from_node = "6629c370-8e71-4e50-a18b-72f9b72b1371"
+to_node = "70552794-4f72-4592-82b4-a8a6ef11d617"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_awyrd"]
+script = ExtResource("5")
+from_node = "cbe3b999-7f40-4253-b44a-d4ade511abad"
+to_node = "70552794-4f72-4592-82b4-a8a6ef11d617"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_sjvfw"]
+script = ExtResource("5")
+from_node = "70552794-4f72-4592-82b4-a8a6ef11d617"
+to_node = "9983f4f6-b040-4865-a7db-8dec27de12a1"
+from_port = 0
+from_port_name = "true_flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_chnbg"]
+script = ExtResource("5")
+from_node = "924cc4d9-eaf6-4203-814f-e5dd9330941b"
+to_node = "f8131fa8-b690-4dd2-9688-b3f124f49c99"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_ls8ol"]
+script = ExtResource("5")
+from_node = "f8131fa8-b690-4dd2-9688-b3f124f49c99"
+to_node = "9983f4f6-b040-4865-a7db-8dec27de12a1"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_s68gj"]
+script = ExtResource("5")
+from_node = "2baaf96f-785b-4741-b96a-5d6fd391a9ec"
+to_node = "77945291-93a3-4d7d-af62-1afd6d78f4cc"
+from_port = 0
+from_port_name = "flow_body"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_jop7w"]
+script = ExtResource("5")
+from_node = "675a2380-501e-426f-98d9-5d15264b805e"
+to_node = "195d83f8-5099-4e6b-adcd-0afca185ba51"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_6ffmh"]
+script = ExtResource("5")
+from_node = "b69d4a55-a3b3-45b6-ab78-6770a0e5368d"
+to_node = "195d83f8-5099-4e6b-adcd-0afca185ba51"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_hnlgp"]
+script = ExtResource("5")
+from_node = "195d83f8-5099-4e6b-adcd-0afca185ba51"
+to_node = "d1fcb4b0-1385-44db-ad1f-c5c8fa7f8bf3"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_lxm57"]
+script = ExtResource("5")
+from_node = "2baaf96f-785b-4741-b96a-5d6fd391a9ec"
+to_node = "24f13739-e37b-4361-bdb5-d277f07697fd"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_nt6as"]
+script = ExtResource("5")
+from_node = "24f13739-e37b-4361-bdb5-d277f07697fd"
+to_node = "d1fcb4b0-1385-44db-ad1f-c5c8fa7f8bf3"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_2y6n7"]
+script = ExtResource("5")
+from_node = "d1fcb4b0-1385-44db-ad1f-c5c8fa7f8bf3"
+to_node = "6e576676-b2d4-4be3-ad8e-a237ddd4087c"
+from_port = 0
+from_port_name = "result"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_i2lk7"]
+script = ExtResource("5")
+from_node = "6e576676-b2d4-4be3-ad8e-a237ddd4087c"
+to_node = "77945291-93a3-4d7d-af62-1afd6d78f4cc"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "value_in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_k5g6l"]
+script = ExtResource("5")
+from_node = "77945291-93a3-4d7d-af62-1afd6d78f4cc"
+to_node = "8f13c1f3-b927-46e3-8fb6-d57c4a5daa94"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_salxe"]
+script = ExtResource("5")
+from_node = "8580b0eb-aa1c-4e20-a68d-dd45c46d854e"
+to_node = "8f13c1f3-b927-46e3-8fb6-d57c4a5daa94"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "value_in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_44hvi"]
+script = ExtResource("5")
+from_node = "8f13c1f3-b927-46e3-8fb6-d57c4a5daa94"
+to_node = "bed4851b-414e-4f16-8ca3-24e54a58e853"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_q07sm"]
+script = ExtResource("5")
+from_node = "82cffef8-3794-453c-a576-60f87845e8e0"
+to_node = "242f6668-8b66-4c31-95fa-6ec391bae7a8"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_57r8g"]
+script = ExtResource("5")
+from_node = "77945291-93a3-4d7d-af62-1afd6d78f4cc"
+to_node = "3a13249e-bcde-4e73-9e99-19eed025abdb"
+from_port = 1
+from_port_name = "value_out"
+to_port = 0
+to_port_name = "in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_vhtbq"]
+script = ExtResource("5")
+from_node = "65c63349-57b3-4a32-a432-c38a3fc92afb"
+to_node = "242f6668-8b66-4c31-95fa-6ec391bae7a8"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_nkwn2"]
+script = ExtResource("5")
+from_node = "242f6668-8b66-4c31-95fa-6ec391bae7a8"
+to_node = "bed4851b-414e-4f16-8ca3-24e54a58e853"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_lm83o"]
+script = ExtResource("5")
+from_node = "8f13c1f3-b927-46e3-8fb6-d57c4a5daa94"
+to_node = "28255eae-5e73-481b-a35c-30efa661e2db"
+from_port = 1
+from_port_name = "value_out"
+to_port = 0
+to_port_name = "in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_81ft6"]
+script = ExtResource("5")
+from_node = "bed4851b-414e-4f16-8ca3-24e54a58e853"
+to_node = "201b0e7c-1abe-48fd-b257-b11989a653c9"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_o77py"]
+script = ExtResource("5")
+from_node = "69bb8a8f-0d28-44aa-b6a6-a559eca23a93"
+to_node = "201b0e7c-1abe-48fd-b257-b11989a653c9"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_5safr"]
+script = ExtResource("5")
+from_node = "9e5985d7-9201-4500-833d-bb781a1b077c"
+to_node = "c43e8ccf-b7ce-439f-b942-3fa30d1a2b39"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_71n4d"]
+script = ExtResource("5")
+from_node = "c43e8ccf-b7ce-439f-b942-3fa30d1a2b39"
+to_node = "3a92d2c0-1865-468a-83c9-c81add3a60ce"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_qhvmu"]
+script = ExtResource("5")
+from_node = "3a92d2c0-1865-468a-83c9-c81add3a60ce"
+to_node = "9befe35f-5ba9-459d-a660-d72e20b896a5"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_nqln4"]
+script = ExtResource("5")
+from_node = "033fa077-1786-48d1-a384-b2cbbddbed7a"
+to_node = "37bf8cc3-a36d-4e30-b385-aab64d36b0d3"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_fqt7f"]
+script = ExtResource("5")
+from_node = "37bf8cc3-a36d-4e30-b385-aab64d36b0d3"
+to_node = "9befe35f-5ba9-459d-a660-d72e20b896a5"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_j5bo4"]
+script = ExtResource("5")
+from_node = "fbb1d37b-a4d4-40e0-8916-0139653a18e9"
+to_node = "07d2c2f7-3d70-4fab-8aec-8d4423a026bd"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_1l88j"]
+script = ExtResource("5")
+from_node = "07d2c2f7-3d70-4fab-8aec-8d4423a026bd"
+to_node = "2eaebef3-d1e7-411b-9d90-48b83e636846"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_mxgxm"]
+script = ExtResource("5")
+from_node = "0c075a35-d10e-44a6-ac66-a135dcecce3a"
+to_node = "e4e06eab-b87e-4d55-81f0-644cee3b271c"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_7sxk4"]
+script = ExtResource("5")
+from_node = "2eaebef3-d1e7-411b-9d90-48b83e636846"
+to_node = "26982072-3250-4939-832b-0426b5488830"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_elnh7"]
+script = ExtResource("5")
+from_node = "9befe35f-5ba9-459d-a660-d72e20b896a5"
+to_node = "2eaebef3-d1e7-411b-9d90-48b83e636846"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_rcq5y"]
+script = ExtResource("5")
+from_node = "2baaf96f-785b-4741-b96a-5d6fd391a9ec"
+to_node = "3a92d2c0-1865-468a-83c9-c81add3a60ce"
+from_port = 2
+from_port_name = "flow_exit"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_g46id"]
+script = ExtResource("5")
+from_node = "9983f4f6-b040-4865-a7db-8dec27de12a1"
+to_node = "2baaf96f-785b-4741-b96a-5d6fd391a9ec"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_icpbq"]
+script = ExtResource("5")
+from_node = "70552794-4f72-4592-82b4-a8a6ef11d617"
+to_node = "2baaf96f-785b-4741-b96a-5d6fd391a9ec"
+from_port = 1
+from_port_name = "false_flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_1x0q0"]
+script = ExtResource("5")
+from_node = "e4e06eab-b87e-4d55-81f0-644cee3b271c"
+to_node = "26982072-3250-4939-832b-0426b5488830"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_uldqd"]
+script = ExtResource("7")
+id = "e5bec568-98e4-4fa2-a5dc-551563756af8"
+type = "3cebc447-ab62-40e0-a36c-2012f3406d03"
+properties = {}
+position = Vector2(580, 540)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_vb7c3"]
+script = ExtResource("7")
+id = "7080ef4b-b783-493f-9ac0-7e4088d2fe5d"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 4
+}
+position = Vector2(980, 540)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_hqsaq"]
+script = ExtResource("7")
+id = "978a7e34-1419-40c1-a1a8-a1a90555d116"
+type = "a0ee0399-2324-42f0-9102-19f8c97208d5"
+properties = {
+"index": 0,
+"name": ""
+}
+position = Vector2(320, 700)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_jgfey"]
+script = ExtResource("7")
+id = "42f15c97-151a-43ad-8e0c-6ba660e65b15"
+type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
+properties = {
+"const_b": 255,
+"mode": false
+}
+position = Vector2(640, 680)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_t8uqh"]
+script = ExtResource("7")
+id = "6629c370-8e71-4e50-a18b-72f9b72b1371"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 3
+}
+position = Vector2(1700, 540)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_0s7la"]
+script = ExtResource("7")
+id = "20da54b5-f353-457f-ac9d-23ef2a905dde"
+type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
+properties = {
+"const_b": -256,
+"mode": false
+}
+position = Vector2(980, 860)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_v5t06"]
+script = ExtResource("7")
+id = "cd004ccd-8eac-4bca-8c98-0830d763c666"
+type = "a0ee0399-2324-42f0-9102-19f8c97208d5"
+properties = {
+"index": 0,
+"name": ""
+}
+position = Vector2(580, 920)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_vvqqn"]
+script = ExtResource("7")
+id = "1de99ad6-efa5-4ee6-b035-4528aaa3f2c6"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 256,
+"operator": 3
+}
+position = Vector2(1280, 840)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ixx7p"]
+script = ExtResource("7")
+id = "70552794-4f72-4592-82b4-a8a6ef11d617"
+type = "9700ab27-9c03-4439-9aef-c7556a9f204e"
+properties = {
+"comparator": 2,
+"const_opb": 0
+}
+position = Vector2(2280, 540)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_1tixc"]
+script = ExtResource("7")
+id = "cbe3b999-7f40-4253-b44a-d4ade511abad"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(1700, 840)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_1lsha"]
+script = ExtResource("7")
+id = "9983f4f6-b040-4865-a7db-8dec27de12a1"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 3
+}
+position = Vector2(3020, 540)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_0j6h5"]
+script = ExtResource("7")
+id = "f8131fa8-b690-4dd2-9688-b3f124f49c99"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 256,
+"operator": 0
+}
+position = Vector2(2640, 860)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_p80k7"]
+script = ExtResource("7")
+id = "924cc4d9-eaf6-4203-814f-e5dd9330941b"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(2280, 900)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_83syh"]
+script = ExtResource("7")
+id = "2baaf96f-785b-4741-b96a-5d6fd391a9ec"
+type = "d7885d0e-2af7-41b0-b7e9-b6bbab31fa86"
+properties = {
+"end": 4,
+"start": 0,
+"step": 1
+}
+position = Vector2(1460, 1480)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_0hwlj"]
+script = ExtResource("7")
+id = "77945291-93a3-4d7d-af62-1afd6d78f4cc"
+type = "0b61a2b0-b577-42ee-b5e1-56d9e5b9ed8e"
+properties = {}
+position = Vector2(2860, 1480)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_d36ut"]
+script = ExtResource("7")
+id = "675a2380-501e-426f-98d9-5d15264b805e"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(1060, 1860)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_sion7"]
+script = ExtResource("7")
+id = "195d83f8-5099-4e6b-adcd-0afca185ba51"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 2
+}
+position = Vector2(1500, 1920)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_k1q64"]
+script = ExtResource("7")
+id = "b69d4a55-a3b3-45b6-ab78-6770a0e5368d"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 5
+}
+position = Vector2(1060, 2060)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_lmnw7"]
+script = ExtResource("7")
+id = "d1fcb4b0-1385-44db-ad1f-c5c8fa7f8bf3"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(2180, 1860)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_nkfpc"]
+script = ExtResource("7")
+id = "24f13739-e37b-4361-bdb5-d277f07697fd"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 2
+}
+position = Vector2(1820, 1720)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_wdfov"]
+script = ExtResource("7")
+id = "6e576676-b2d4-4be3-ad8e-a237ddd4087c"
+type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
+properties = {
+"const_b": 255,
+"mode": false
+}
+position = Vector2(2520, 1780)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ltnlq"]
+script = ExtResource("7")
+id = "8f13c1f3-b927-46e3-8fb6-d57c4a5daa94"
+type = "0b61a2b0-b577-42ee-b5e1-56d9e5b9ed8e"
+properties = {}
+position = Vector2(3520, 1480)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_yfltn"]
+script = ExtResource("7")
+id = "8580b0eb-aa1c-4e20-a68d-dd45c46d854e"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(3020, 1740)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_848b0"]
+script = ExtResource("7")
+id = "bed4851b-414e-4f16-8ca3-24e54a58e853"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 4
+}
+position = Vector2(4120, 1480)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_x8ru4"]
+script = ExtResource("7")
+id = "82cffef8-3794-453c-a576-60f87845e8e0"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(3500, 1780)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_atgo0"]
+script = ExtResource("7")
+id = "242f6668-8b66-4c31-95fa-6ec391bae7a8"
+type = "699bd4ce-5aa0-444a-bdde-cc7fffac076f"
+properties = {
+"const_b": 0,
+"mode": false
+}
+position = Vector2(3820, 1780)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_pkf5t"]
+script = ExtResource("7")
+id = "3a13249e-bcde-4e73-9e99-19eed025abdb"
+type = "fdcdda5b-1d76-4225-8711-280fa33b69da"
+properties = {
+"portal_name": "f"
+}
+position = Vector2(3080, 1580)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_srkce"]
+script = ExtResource("7")
+id = "65c63349-57b3-4a32-a432-c38a3fc92afb"
+type = "2b76b77e-6a15-42da-bfe8-a3cf862fc782"
+properties = {
+"input_portal_id": "3a13249e-bcde-4e73-9e99-19eed025abdb"
+}
+position = Vector2(3600, 2000)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_qiwut"]
+script = ExtResource("7")
+id = "28255eae-5e73-481b-a35c-30efa661e2db"
+type = "fdcdda5b-1d76-4225-8711-280fa33b69da"
+properties = {
+"portal_name": "t"
+}
+position = Vector2(3780, 1600)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_pdj4g"]
+script = ExtResource("7")
+id = "201b0e7c-1abe-48fd-b257-b11989a653c9"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 3
+}
+position = Vector2(4620, 1480)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_gmy6a"]
+script = ExtResource("7")
+id = "69bb8a8f-0d28-44aa-b6a6-a559eca23a93"
+type = "2b76b77e-6a15-42da-bfe8-a3cf862fc782"
+properties = {
+"input_portal_id": "28255eae-5e73-481b-a35c-30efa661e2db"
+}
+position = Vector2(4280, 1800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_hcct2"]
+script = ExtResource("7")
+id = "3a92d2c0-1865-468a-83c9-c81add3a60ce"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 0
+}
+position = Vector2(2460, 2520)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_8a2kb"]
+script = ExtResource("7")
+id = "9e5985d7-9201-4500-833d-bb781a1b077c"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(1720, 2640)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_2oxvb"]
+script = ExtResource("7")
+id = "c43e8ccf-b7ce-439f-b942-3fa30d1a2b39"
+type = "71831a51-e58b-4871-802b-68970b28d037"
+properties = {
+"const_a": 0,
+"const_b": 4,
+"mode": true
+}
+position = Vector2(2120, 2640)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_m24sp"]
+script = ExtResource("7")
+id = "033fa077-1786-48d1-a384-b2cbbddbed7a"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(2500, 2820)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_g4wxh"]
+script = ExtResource("7")
+id = "9befe35f-5ba9-459d-a660-d72e20b896a5"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 1,
+"variable": 0
+}
+position = Vector2(3240, 2520)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_u5yeg"]
+script = ExtResource("7")
+id = "37bf8cc3-a36d-4e30-b385-aab64d36b0d3"
+type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
+properties = {
+"const_b": 15,
+"mode": false
+}
+position = Vector2(2920, 2760)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_jrrn8"]
+script = ExtResource("7")
+id = "fbb1d37b-a4d4-40e0-8916-0139653a18e9"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(1740, 3340)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_pnr2o"]
+script = ExtResource("7")
+id = "07d2c2f7-3d70-4fab-8aec-8d4423a026bd"
+type = "71831a51-e58b-4871-802b-68970b28d037"
+properties = {
+"const_a": 0,
+"const_b": 4,
+"mode": true
+}
+position = Vector2(2140, 3340)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_jvllq"]
+script = ExtResource("7")
+id = "0c075a35-d10e-44a6-ac66-a135dcecce3a"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(2520, 3520)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_4i5pm"]
+script = ExtResource("7")
+id = "2eaebef3-d1e7-411b-9d90-48b83e636846"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 2,
+"variable": 0
+}
+position = Vector2(2480, 3220)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_q2b3b"]
+script = ExtResource("7")
+id = "e4e06eab-b87e-4d55-81f0-644cee3b271c"
+type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
+properties = {
+"const_b": 15,
+"mode": false
+}
+position = Vector2(2940, 3460)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_s6wm6"]
+script = ExtResource("7")
+id = "26982072-3250-4939-832b-0426b5488830"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 10,
+"index": 3,
+"variable": 0
+}
+position = Vector2(3260, 3220)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_svfbf"]
+script = ExtResource("7")
+id = "7fa5b156-c677-4e60-a37b-fcb076130c3b"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Convert the input value from a signed 16 bit integer, -32768 to 32767 into two byte values for encoding."
+}
+position = Vector2(580, 340)
+node_size = Vector2(1401.8179, 136.36356)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_j53ug"]
+script = ExtResource("7")
+id = "8486f632-92ce-4bff-837c-989f32156304"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Run 4 Feistel loops on the left and right halves to encode them into a new value. The Feistel cipher ensures reversibility in the decode function.
+
+(https://en.wikipedia.org/wiki/Feistel_cipher)
+"
+}
+position = Vector2(200, 1340)
+node_size = Vector2(707.75244, 749.54236)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_reoxp"]
+script = ExtResource("7")
+id = "a463265f-87a0-4c54-a0bc-6fec8d9fc67c"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Convert the resulting 2 byte values into 4 hexadecimal
+digits, 0 to 15. Store them in the global variable \"code_string\"."
+}
+position = Vector2(780, 2680)
+node_size = Vector2(798.96045, 728.04675)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_hfiou"]
+script = ExtResource("8")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("9")]([])
+nodes = {
+"033fa077-1786-48d1-a384-b2cbbddbed7a": SubResource("Resource_m24sp"),
+"07d2c2f7-3d70-4fab-8aec-8d4423a026bd": SubResource("Resource_pnr2o"),
+"0c075a35-d10e-44a6-ac66-a135dcecce3a": SubResource("Resource_jvllq"),
+"195d83f8-5099-4e6b-adcd-0afca185ba51": SubResource("Resource_sion7"),
+"1de99ad6-efa5-4ee6-b035-4528aaa3f2c6": SubResource("Resource_vvqqn"),
+"201b0e7c-1abe-48fd-b257-b11989a653c9": SubResource("Resource_pdj4g"),
+"20da54b5-f353-457f-ac9d-23ef2a905dde": SubResource("Resource_0s7la"),
+"242f6668-8b66-4c31-95fa-6ec391bae7a8": SubResource("Resource_atgo0"),
+"24f13739-e37b-4361-bdb5-d277f07697fd": SubResource("Resource_nkfpc"),
+"26982072-3250-4939-832b-0426b5488830": SubResource("Resource_s6wm6"),
+"28255eae-5e73-481b-a35c-30efa661e2db": SubResource("Resource_qiwut"),
+"2baaf96f-785b-4741-b96a-5d6fd391a9ec": SubResource("Resource_83syh"),
+"2eaebef3-d1e7-411b-9d90-48b83e636846": SubResource("Resource_4i5pm"),
+"37bf8cc3-a36d-4e30-b385-aab64d36b0d3": SubResource("Resource_u5yeg"),
+"3a13249e-bcde-4e73-9e99-19eed025abdb": SubResource("Resource_pkf5t"),
+"3a92d2c0-1865-468a-83c9-c81add3a60ce": SubResource("Resource_hcct2"),
+"42f15c97-151a-43ad-8e0c-6ba660e65b15": SubResource("Resource_jgfey"),
+"65c63349-57b3-4a32-a432-c38a3fc92afb": SubResource("Resource_srkce"),
+"6629c370-8e71-4e50-a18b-72f9b72b1371": SubResource("Resource_t8uqh"),
+"675a2380-501e-426f-98d9-5d15264b805e": SubResource("Resource_d36ut"),
+"69bb8a8f-0d28-44aa-b6a6-a559eca23a93": SubResource("Resource_gmy6a"),
+"6e576676-b2d4-4be3-ad8e-a237ddd4087c": SubResource("Resource_wdfov"),
+"70552794-4f72-4592-82b4-a8a6ef11d617": SubResource("Resource_ixx7p"),
+"7080ef4b-b783-493f-9ac0-7e4088d2fe5d": SubResource("Resource_vb7c3"),
+"77945291-93a3-4d7d-af62-1afd6d78f4cc": SubResource("Resource_0hwlj"),
+"7fa5b156-c677-4e60-a37b-fcb076130c3b": SubResource("Resource_svfbf"),
+"82cffef8-3794-453c-a576-60f87845e8e0": SubResource("Resource_x8ru4"),
+"8486f632-92ce-4bff-837c-989f32156304": SubResource("Resource_j53ug"),
+"8580b0eb-aa1c-4e20-a68d-dd45c46d854e": SubResource("Resource_yfltn"),
+"8f13c1f3-b927-46e3-8fb6-d57c4a5daa94": SubResource("Resource_ltnlq"),
+"924cc4d9-eaf6-4203-814f-e5dd9330941b": SubResource("Resource_p80k7"),
+"978a7e34-1419-40c1-a1a8-a1a90555d116": SubResource("Resource_hqsaq"),
+"9983f4f6-b040-4865-a7db-8dec27de12a1": SubResource("Resource_1lsha"),
+"9befe35f-5ba9-459d-a660-d72e20b896a5": SubResource("Resource_g4wxh"),
+"9e5985d7-9201-4500-833d-bb781a1b077c": SubResource("Resource_8a2kb"),
+"a463265f-87a0-4c54-a0bc-6fec8d9fc67c": SubResource("Resource_reoxp"),
+"b69d4a55-a3b3-45b6-ab78-6770a0e5368d": SubResource("Resource_k1q64"),
+"bed4851b-414e-4f16-8ca3-24e54a58e853": SubResource("Resource_848b0"),
+"c43e8ccf-b7ce-439f-b942-3fa30d1a2b39": SubResource("Resource_2oxvb"),
+"cbe3b999-7f40-4253-b44a-d4ade511abad": SubResource("Resource_1tixc"),
+"cd004ccd-8eac-4bca-8c98-0830d763c666": SubResource("Resource_v5t06"),
+"d1fcb4b0-1385-44db-ad1f-c5c8fa7f8bf3": SubResource("Resource_lmnw7"),
+"e4e06eab-b87e-4d55-81f0-644cee3b271c": SubResource("Resource_q2b3b"),
+"e5bec568-98e4-4fa2-a5dc-551563756af8": SubResource("Resource_uldqd"),
+"f8131fa8-b690-4dd2-9688-b3f124f49c99": SubResource("Resource_0j6h5"),
+"fbb1d37b-a4d4-40e0-8916-0139653a18e9": SubResource("Resource_jrrn8")
+}
+connections = Array[ExtResource("5")]([SubResource("Resource_5k3by"), SubResource("Resource_cc0hh"), SubResource("Resource_wxkib"), SubResource("Resource_jcvqk"), SubResource("Resource_v6gru"), SubResource("Resource_n1y53"), SubResource("Resource_3ub80"), SubResource("Resource_cytkn"), SubResource("Resource_awyrd"), SubResource("Resource_sjvfw"), SubResource("Resource_chnbg"), SubResource("Resource_ls8ol"), SubResource("Resource_s68gj"), SubResource("Resource_jop7w"), SubResource("Resource_6ffmh"), SubResource("Resource_hnlgp"), SubResource("Resource_lxm57"), SubResource("Resource_nt6as"), SubResource("Resource_2y6n7"), SubResource("Resource_i2lk7"), SubResource("Resource_k5g6l"), SubResource("Resource_salxe"), SubResource("Resource_44hvi"), SubResource("Resource_q07sm"), SubResource("Resource_57r8g"), SubResource("Resource_vhtbq"), SubResource("Resource_nkwn2"), SubResource("Resource_lm83o"), SubResource("Resource_81ft6"), SubResource("Resource_o77py"), SubResource("Resource_5safr"), SubResource("Resource_71n4d"), SubResource("Resource_qhvmu"), SubResource("Resource_nqln4"), SubResource("Resource_fqt7f"), SubResource("Resource_j5bo4"), SubResource("Resource_1l88j"), SubResource("Resource_mxgxm"), SubResource("Resource_7sxk4"), SubResource("Resource_elnh7"), SubResource("Resource_rcq5y"), SubResource("Resource_g46id"), SubResource("Resource_icpbq"), SubResource("Resource_1x0q0")])
+frames = Array[ExtResource("6")]([])
+inputs = Array[String](["value"])
+outputs = Array[String](["encoded_value"])
+tabs = Array[Dictionary]([])
+main_tab = {
+"offset": Vector2(-369.81674, 475.93433),
+"zoom": 0.4545453
+}
+
+[sub_resource type="Resource" id="Resource_dr55n"]
+script = ExtResource("17")
+subgraph_name = "encode_value"
+logic_graph = SubResource("Resource_hfiou")
+
+[sub_resource type="Resource" id="Resource_qohh2"]
+script = ExtResource("7")
+id = "542c7709-12cd-40c3-9d3d-5c9ebd550204"
+type = "5c9745cb-3ced-4209-9fc2-9afd6a2b9fba"
+properties = {
+"inputs": Array[Dictionary]([{
+"name": "value",
+"value": 0
+}]),
+"subgraph": SubResource("Resource_dr55n")
+}
+position = Vector2(2920, 420)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_81485"]
+script = ExtResource("7")
+id = "a05a2184-6716-4d60-baa4-d62262c4614b"
+type = "0b61a2b0-b577-42ee-b5e1-56d9e5b9ed8e"
+properties = {}
+position = Vector2(1880, 420)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_c5xb1"]
+script = ExtResource("16")
+target_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+expected_kind = &"screen"
+
+[sub_resource type="Resource" id="Resource_g7t84"]
+script = ExtResource("16")
+target_id = &"138b2768-d53c-42d3-9395-8c8d3361b05d"
+expected_kind = &"instrument"
+
+[sub_resource type="Resource" id="Resource_iw7ke"]
+script = ExtResource("7")
+id = "84d7d914-7afc-4877-918f-fe0457ecf660"
+type = "b98a814f-27e1-45c6-87df-6fe4688eb51a"
+properties = {
+"instrument": SubResource("Resource_g7t84"),
+"screen": SubResource("Resource_c5xb1"),
+"value": 0
+}
+position = Vector2(3720, 420)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_754g7"]
+script = ExtResource("7")
+id = "f4da86a0-adf9-49f7-a584-4d37cdc1f34b"
+type = "d7885d0e-2af7-41b0-b7e9-b6bbab31fa86"
+properties = {
+"end": 4,
+"start": 0,
+"step": 1
+}
+position = Vector2(1780, 1160)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_j66oo"]
+script = ExtResource("16")
+target_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+expected_kind = &"screen"
+
+[sub_resource type="Resource" id="Resource_nt3kn"]
+script = ExtResource("16")
+target_id = &""
+expected_kind = &"instrument"
+
+[sub_resource type="Resource" id="Resource_2alwt"]
+script = ExtResource("7")
+id = "0f671928-7ab2-4e04-a99c-9c080e24f830"
+type = "b98a814f-27e1-45c6-87df-6fe4688eb51a"
+properties = {
+"instrument": SubResource("Resource_nt3kn"),
+"screen": SubResource("Resource_j66oo"),
+"value": 0
+}
+position = Vector2(2920, 1160)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_35k5q"]
+script = ExtResource("7")
+id = "19c8a040-405d-481a-9e3d-46df42ce2739"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 0
+}
+position = Vector2(2520, 1400)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_5yyif"]
+script = ExtResource("5")
+from_node = "84fc74ad-bd11-440b-b4c2-a1dd44274d68"
+to_node = "b7ba7b30-24c0-4a06-bf73-1a32e7af0daa"
+from_port = 0
+from_port_name = "flow_body"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_1nptn"]
+script = ExtResource("5")
+from_node = "d0260c27-341c-4006-87dd-f2f46a047b9c"
+to_node = "a3a272c8-a325-4723-9f2a-7139f57199bb"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_r0ys0"]
+script = ExtResource("5")
+from_node = "d6460557-8b5c-4e81-83c7-38787a362240"
+to_node = "a3a272c8-a325-4723-9f2a-7139f57199bb"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_0b3qc"]
+script = ExtResource("5")
+from_node = "2cde760d-3a4d-4ea7-b180-61ab7c1e8149"
+to_node = "d6460557-8b5c-4e81-83c7-38787a362240"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_2ddwu"]
+script = ExtResource("5")
+from_node = "a3a272c8-a325-4723-9f2a-7139f57199bb"
+to_node = "ca530e27-a195-4a57-9884-7e2d6a421b2c"
+from_port = 0
+from_port_name = "result"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_n263i"]
+script = ExtResource("5")
+from_node = "ca530e27-a195-4a57-9884-7e2d6a421b2c"
+to_node = "b7ba7b30-24c0-4a06-bf73-1a32e7af0daa"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "value_in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_bi87d"]
+script = ExtResource("5")
+from_node = "6fffab05-140f-4253-9648-ff6b980f7439"
+to_node = "d6460557-8b5c-4e81-83c7-38787a362240"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_bjssk"]
+script = ExtResource("5")
+from_node = "b7ba7b30-24c0-4a06-bf73-1a32e7af0daa"
+to_node = "accfed13-4c26-4089-8630-5c45042298d5"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_k1yxo"]
+script = ExtResource("5")
+from_node = "b7ba7b30-24c0-4a06-bf73-1a32e7af0daa"
+to_node = "4e1f192c-4798-4eaa-b14b-ff635991cb4a"
+from_port = 1
+from_port_name = "value_out"
+to_port = 0
+to_port_name = "in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_rt6gw"]
+script = ExtResource("5")
+from_node = "70b3505a-93ae-4d9e-a1c9-deec05d86f8d"
+to_node = "accfed13-4c26-4089-8630-5c45042298d5"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "value_in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_edyyo"]
+script = ExtResource("5")
+from_node = "67a7c8ef-a92c-4219-9a0f-b9f1dc9bce44"
+to_node = "d58290a2-f6ef-4da6-9104-7b4bcc3d737d"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_gndr6"]
+script = ExtResource("5")
+from_node = "accfed13-4c26-4089-8630-5c45042298d5"
+to_node = "5bed0926-99d7-4ec1-946e-7eef42957342"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_7y15p"]
+script = ExtResource("5")
+from_node = "accfed13-4c26-4089-8630-5c45042298d5"
+to_node = "8e7467fa-37ce-4f15-9724-52ce003d40a0"
+from_port = 1
+from_port_name = "value_out"
+to_port = 0
+to_port_name = "in"
+type = 1
+
+[sub_resource type="Resource" id="Resource_nx68m"]
+script = ExtResource("5")
+from_node = "70e4bfd8-ba70-4300-8add-98d4e92ef574"
+to_node = "d58290a2-f6ef-4da6-9104-7b4bcc3d737d"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_vb24l"]
+script = ExtResource("5")
+from_node = "d58290a2-f6ef-4da6-9104-7b4bcc3d737d"
+to_node = "5bed0926-99d7-4ec1-946e-7eef42957342"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_iy202"]
+script = ExtResource("5")
+from_node = "5bed0926-99d7-4ec1-946e-7eef42957342"
+to_node = "7115da7c-4b45-40ad-93e7-482a26dda38d"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_upemt"]
+script = ExtResource("5")
+from_node = "ffb63efa-5fb9-4a14-a3b1-22f80dc724fc"
+to_node = "7115da7c-4b45-40ad-93e7-482a26dda38d"
+from_port = 0
+from_port_name = "out"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_w7qog"]
+script = ExtResource("5")
+from_node = "bf5a845a-a3e3-4bc1-aa64-7de9faf0261c"
+to_node = "b69f3361-2d83-4d8c-9c49-7a9d8a64f643"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_p4vya"]
+script = ExtResource("5")
+from_node = "9c931793-0734-4744-84d7-9afc15cccc1a"
+to_node = "07a35fc1-797c-44a8-ad18-3835f06e73d6"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_o4pfb"]
+script = ExtResource("5")
+from_node = "07a35fc1-797c-44a8-ad18-3835f06e73d6"
+to_node = "b89a1a4a-f9cf-4050-b959-61278999c0ca"
+from_port = 0
+from_port_name = "out"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_6dn6j"]
+script = ExtResource("5")
+from_node = "698d80d8-d578-41c9-91d6-8fc23f56c52c"
+to_node = "b89a1a4a-f9cf-4050-b959-61278999c0ca"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_krvcb"]
+script = ExtResource("5")
+from_node = "b89a1a4a-f9cf-4050-b959-61278999c0ca"
+to_node = "b69f3361-2d83-4d8c-9c49-7a9d8a64f643"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_31vm4"]
+script = ExtResource("5")
+from_node = "935e39d5-e875-4e65-bd2b-279419ff2202"
+to_node = "7b2484b1-de98-49f8-8a24-5a846be5e001"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_0qbab"]
+script = ExtResource("5")
+from_node = "7b2484b1-de98-49f8-8a24-5a846be5e001"
+to_node = "e2c15abc-2456-4ed4-bf58-84b991b0bade"
+from_port = 0
+from_port_name = "out"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_crxrt"]
+script = ExtResource("5")
+from_node = "e2c15abc-2456-4ed4-bf58-84b991b0bade"
+to_node = "396cfb23-bfd7-4ee7-953c-7ed80ff64bdf"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_0n3ce"]
+script = ExtResource("5")
+from_node = "b69f3361-2d83-4d8c-9c49-7a9d8a64f643"
+to_node = "396cfb23-bfd7-4ee7-953c-7ed80ff64bdf"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_lf4vy"]
+script = ExtResource("5")
+from_node = "bef45993-3636-41bc-8ee5-8f709c5ff9ab"
+to_node = "e2c15abc-2456-4ed4-bf58-84b991b0bade"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_v2v5k"]
+script = ExtResource("5")
+from_node = "1b21d1b6-fe0d-478b-97bc-2b88bd3ba7ee"
+to_node = "61e32036-9d2a-4d69-950b-741c6f327cfd"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_5y63w"]
+script = ExtResource("5")
+from_node = "61e32036-9d2a-4d69-950b-741c6f327cfd"
+to_node = "fc67c1f2-5fd3-4cfc-b2a1-d64d8a6f91f7"
+from_port = 0
+from_port_name = "true_flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_4qc5n"]
+script = ExtResource("5")
+from_node = "5d235469-b3a8-4b5d-ba48-9a8fc9b6abea"
+to_node = "5122a2a5-337a-4577-bbba-3c1f9480b1d2"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_y3ret"]
+script = ExtResource("5")
+from_node = "5122a2a5-337a-4577-bbba-3c1f9480b1d2"
+to_node = "d332030b-4343-4cc1-a930-d37fe420ab0d"
+from_port = 0
+from_port_name = "result"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_7thjh"]
+script = ExtResource("5")
+from_node = "6121de34-667f-4ca7-8a08-a711e50cbdc6"
+to_node = "d332030b-4343-4cc1-a930-d37fe420ab0d"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_f1gwi"]
+script = ExtResource("5")
+from_node = "d332030b-4343-4cc1-a930-d37fe420ab0d"
+to_node = "fc67c1f2-5fd3-4cfc-b2a1-d64d8a6f91f7"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_lc1ei"]
+script = ExtResource("5")
+from_node = "61e32036-9d2a-4d69-950b-741c6f327cfd"
+to_node = "58d54d9d-6cc3-41d5-b40c-bbb1de0eb60d"
+from_port = 1
+from_port_name = "false_flow"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_ed6ue"]
+script = ExtResource("5")
+from_node = "336a8877-bb7d-4cfc-bbc7-22237e46abe6"
+to_node = "0641bf3a-a1d0-422b-8c0f-5f2c6fa331ba"
+from_port = 0
+from_port_name = "val"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_cdh1n"]
+script = ExtResource("5")
+from_node = "0641bf3a-a1d0-422b-8c0f-5f2c6fa331ba"
+to_node = "2bd578a8-78fd-406a-88c2-1244791320e7"
+from_port = 0
+from_port_name = "result"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_j45ca"]
+script = ExtResource("5")
+from_node = "2bd578a8-78fd-406a-88c2-1244791320e7"
+to_node = "12e9a2de-7895-493e-9c9f-ee2326348691"
+from_port = 0
+from_port_name = "result"
+to_port = 0
+to_port_name = "a_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_jmqgj"]
+script = ExtResource("5")
+from_node = "8f449c7f-2e90-4567-910a-9a6b7e5fd66d"
+to_node = "12e9a2de-7895-493e-9c9f-ee2326348691"
+from_port = 0
+from_port_name = "val"
+to_port = 1
+to_port_name = "b_val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_tmsm4"]
+script = ExtResource("5")
+from_node = "12e9a2de-7895-493e-9c9f-ee2326348691"
+to_node = "58d54d9d-6cc3-41d5-b40c-bbb1de0eb60d"
+from_port = 0
+from_port_name = "result"
+to_port = 1
+to_port_name = "val"
+type = 1
+
+[sub_resource type="Resource" id="Resource_xghsb"]
+script = ExtResource("5")
+from_node = "7115da7c-4b45-40ad-93e7-482a26dda38d"
+to_node = "61e32036-9d2a-4d69-950b-741c6f327cfd"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_xjrmx"]
+script = ExtResource("5")
+from_node = "396cfb23-bfd7-4ee7-953c-7ed80ff64bdf"
+to_node = "84fc74ad-bd11-440b-b4c2-a1dd44274d68"
+from_port = 0
+from_port_name = "flow_out"
+to_port = 0
+to_port_name = "flow_in"
+type = 0
+
+[sub_resource type="Resource" id="Resource_74kjn"]
+script = ExtResource("5")
+from_node = "84fc74ad-bd11-440b-b4c2-a1dd44274d68"
+to_node = "d0260c27-341c-4006-87dd-f2f46a047b9c"
+from_port = 1
+from_port_name = "index"
+to_port = 0
+to_port_name = "index"
+type = 1
+
+[sub_resource type="Resource" id="Resource_g8fuy"]
+script = ExtResource("7")
+id = "bf5a845a-a3e3-4bc1-aa64-7de9faf0261c"
+type = "3cebc447-ab62-40e0-a36c-2012f3406d03"
+properties = {}
+position = Vector2(2880, 1040)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ahxc6"]
+script = ExtResource("7")
+id = "84fc74ad-bd11-440b-b4c2-a1dd44274d68"
+type = "d7885d0e-2af7-41b0-b7e9-b6bbab31fa86"
+properties = {
+"end": -1,
+"start": 3,
+"step": -1
+}
+position = Vector2(3440, 2140)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_kk3qx"]
+script = ExtResource("7")
+id = "d0260c27-341c-4006-87dd-f2f46a047b9c"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 2
+}
+position = Vector2(4020, 2380)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_1884x"]
+script = ExtResource("7")
+id = "d6460557-8b5c-4e81-83c7-38787a362240"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 2
+}
+position = Vector2(3765.6008, 2594.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_mjjib"]
+script = ExtResource("7")
+id = "2cde760d-3a4d-4ea7-b180-61ab7c1e8149"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(3325.6008, 2534.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_3ndle"]
+script = ExtResource("7")
+id = "a3a272c8-a325-4723-9f2a-7139f57199bb"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(4445.6006, 2574.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_v0k5w"]
+script = ExtResource("7")
+id = "ca530e27-a195-4a57-9884-7e2d6a421b2c"
+type = "7b7dac05-cfcd-4b36-94de-7461bbda7e24"
+properties = {
+"const_b": 255,
+"mode": false
+}
+position = Vector2(4745.601, 2474.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_hmib7"]
+script = ExtResource("7")
+id = "6fffab05-140f-4253-9648-ff6b980f7439"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 5
+}
+position = Vector2(3325.6008, 2734.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_gbso7"]
+script = ExtResource("7")
+id = "b7ba7b30-24c0-4a06-bf73-1a32e7af0daa"
+type = "0b61a2b0-b577-42ee-b5e1-56d9e5b9ed8e"
+properties = {}
+position = Vector2(5125.601, 2154.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_to6ug"]
+script = ExtResource("7")
+id = "4e1f192c-4798-4eaa-b14b-ff635991cb4a"
+type = "fdcdda5b-1d76-4225-8711-280fa33b69da"
+properties = {
+"portal_name": "f"
+}
+position = Vector2(5345.601, 2254.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_4m2mt"]
+script = ExtResource("7")
+id = "70b3505a-93ae-4d9e-a1c9-deec05d86f8d"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(5285.601, 2414.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_2wy22"]
+script = ExtResource("7")
+id = "67a7c8ef-a92c-4219-9a0f-b9f1dc9bce44"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(5740, 2460)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ik86i"]
+script = ExtResource("7")
+id = "accfed13-4c26-4089-8630-5c45042298d5"
+type = "0b61a2b0-b577-42ee-b5e1-56d9e5b9ed8e"
+properties = {}
+position = Vector2(5785.601, 2154.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_a5e3o"]
+script = ExtResource("7")
+id = "70e4bfd8-ba70-4300-8add-98d4e92ef574"
+type = "2b76b77e-6a15-42da-bfe8-a3cf862fc782"
+properties = {
+"input_portal_id": "4e1f192c-4798-4eaa-b14b-ff635991cb4a"
+}
+position = Vector2(5865.601, 2674.7903)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_sr868"]
+script = ExtResource("7")
+id = "8e7467fa-37ce-4f15-9724-52ce003d40a0"
+type = "fdcdda5b-1d76-4225-8711-280fa33b69da"
+properties = {
+"portal_name": "t"
+}
+position = Vector2(6045.601, 2274.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_bxaqt"]
+script = ExtResource("7")
+id = "d58290a2-f6ef-4da6-9104-7b4bcc3d737d"
+type = "699bd4ce-5aa0-444a-bdde-cc7fffac076f"
+properties = {
+"const_b": 0,
+"mode": false
+}
+position = Vector2(6085.601, 2454.7903)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_julkt"]
+script = ExtResource("7")
+id = "5bed0926-99d7-4ec1-946e-7eef42957342"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 3
+}
+position = Vector2(6385.6016, 2154.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_avh5d"]
+script = ExtResource("7")
+id = "ffb63efa-5fb9-4a14-a3b1-22f80dc724fc"
+type = "2b76b77e-6a15-42da-bfe8-a3cf862fc782"
+properties = {
+"input_portal_id": "8e7467fa-37ce-4f15-9724-52ce003d40a0"
+}
+position = Vector2(6545.6006, 2474.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_xd5ls"]
+script = ExtResource("7")
+id = "7115da7c-4b45-40ad-93e7-482a26dda38d"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 4
+}
+position = Vector2(6885.601, 2154.79)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_i7cl3"]
+script = ExtResource("7")
+id = "b69f3361-2d83-4d8c-9c49-7a9d8a64f643"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 3
+}
+position = Vector2(3360, 1040)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_56msh"]
+script = ExtResource("7")
+id = "9c931793-0734-4744-84d7-9afc15cccc1a"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 0
+}
+position = Vector2(2000, 1240)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_q887j"]
+script = ExtResource("7")
+id = "07a35fc1-797c-44a8-ad18-3835f06e73d6"
+type = "71831a51-e58b-4871-802b-68970b28d037"
+properties = {
+"const_a": 0,
+"const_b": 4,
+"mode": false
+}
+position = Vector2(2380, 1240)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_5i73n"]
+script = ExtResource("7")
+id = "b89a1a4a-f9cf-4050-b959-61278999c0ca"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(2800, 1240)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_w2s4j"]
+script = ExtResource("7")
+id = "698d80d8-d578-41c9-91d6-8fc23f56c52c"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 1,
+"variable": 0
+}
+position = Vector2(2320, 1500)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_4w1d5"]
+script = ExtResource("7")
+id = "935e39d5-e875-4e65-bd2b-279419ff2202"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 2,
+"variable": 0
+}
+position = Vector2(3180, 1320)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_w4v8l"]
+script = ExtResource("7")
+id = "7b2484b1-de98-49f8-8a24-5a846be5e001"
+type = "71831a51-e58b-4871-802b-68970b28d037"
+properties = {
+"const_a": 0,
+"const_b": 4,
+"mode": false
+}
+position = Vector2(3640, 1320)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_k4umr"]
+script = ExtResource("7")
+id = "e2c15abc-2456-4ed4-bf58-84b991b0bade"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(4060, 1240)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ikhtc"]
+script = ExtResource("7")
+id = "396cfb23-bfd7-4ee7-953c-7ed80ff64bdf"
+type = "bd16fde6-9f4e-4df4-8515-5f4306e50747"
+properties = {
+"const": 0,
+"index": 0,
+"variable": 4
+}
+position = Vector2(4400, 1040)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_vi88o"]
+script = ExtResource("7")
+id = "bef45993-3636-41bc-8ee5-8f709c5ff9ab"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 3,
+"variable": 0
+}
+position = Vector2(3620, 1560)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_odust"]
+script = ExtResource("7")
+id = "61e32036-9d2a-4d69-950b-741c6f327cfd"
+type = "9700ab27-9c03-4439-9aef-c7556a9f204e"
+properties = {
+"comparator": 2,
+"const_opb": 128
+}
+position = Vector2(4320, 3480)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_2h6fn"]
+script = ExtResource("7")
+id = "1b21d1b6-fe0d-478b-97bc-2b88bd3ba7ee"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(3820, 3580)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_62syn"]
+script = ExtResource("7")
+id = "fc67c1f2-5fd3-4cfc-b2a1-d64d8a6f91f7"
+type = "d7f18ca9-eafb-4d15-ae57-2b21584086fc"
+properties = {
+"index": 0,
+"name": ""
+}
+position = Vector2(6140, 3480)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_cjclm"]
+script = ExtResource("7")
+id = "5d235469-b3a8-4b5d-ba48-9a8fc9b6abea"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(4880, 3620)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_iwgok"]
+script = ExtResource("7")
+id = "5122a2a5-337a-4577-bbba-3c1f9480b1d2"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 256,
+"operator": 2
+}
+position = Vector2(5240, 3640)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_6wbji"]
+script = ExtResource("7")
+id = "d332030b-4343-4cc1-a930-d37fe420ab0d"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(5700, 3640)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_iptk8"]
+script = ExtResource("7")
+id = "6121de34-667f-4ca7-8a08-a711e50cbdc6"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(5240, 3880)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_p0cos"]
+script = ExtResource("7")
+id = "58d54d9d-6cc3-41d5-b40c-bbb1de0eb60d"
+type = "d7f18ca9-eafb-4d15-ae57-2b21584086fc"
+properties = {
+"index": 0,
+"name": ""
+}
+position = Vector2(4920, 4100)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_f12lm"]
+script = ExtResource("7")
+id = "336a8877-bb7d-4cfc-bbc7-22237e46abe6"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(3300, 4160)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_rh0h1"]
+script = ExtResource("7")
+id = "0641bf3a-a1d0-422b-8c0f-5f2c6fa331ba"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 256,
+"operator": 1
+}
+position = Vector2(3700, 4160)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_f23ak"]
+script = ExtResource("7")
+id = "2bd578a8-78fd-406a-88c2-1244791320e7"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 256,
+"operator": 2
+}
+position = Vector2(4040, 4160)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_ifu6p"]
+script = ExtResource("7")
+id = "12e9a2de-7895-493e-9c9f-ee2326348691"
+type = "0e45e2d8-c81e-4b2d-bdee-f1d7195290b2"
+properties = {
+"const_opb": 0,
+"operator": 0
+}
+position = Vector2(4400, 4160)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_6dka6"]
+script = ExtResource("7")
+id = "8f449c7f-2e90-4567-910a-9a6b7e5fd66d"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(4000, 4400)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_vxfgi"]
+script = ExtResource("7")
+id = "d33d75c7-abc9-4a6e-9e5b-30fd5ea05297"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Convert the 4 hexadecimal digits in the global variable \"code_string\" into 2 bytes for the decode."
+}
+position = Vector2(2800, 680)
+node_size = Vector2(996.70044, 238.68005)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_3axck"]
+script = ExtResource("7")
+id = "6fd67f94-3b80-4cb7-a721-c89386e034e3"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Run 4  Feistel loops in reverse on the decoded value to restore the original 2 bytes."
+}
+position = Vector2(2320, 2120)
+node_size = Vector2(767.07227, 756.3915)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_cgskn"]
+script = ExtResource("7")
+id = "4df6fa06-ce10-4de0-ad90-9221088a6cc1"
+type = "8f566861-9c93-4c74-a6bb-ce19067a4c0b"
+properties = {
+"text": "Combine the resulting 2 bytes into a single signed 16 bit integer."
+}
+position = Vector2(2420, 3560)
+node_size = Vector2(627.6799, 752.74)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_svs2l"]
+script = ExtResource("8")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("9")]([])
+nodes = {
+"0641bf3a-a1d0-422b-8c0f-5f2c6fa331ba": SubResource("Resource_rh0h1"),
+"07a35fc1-797c-44a8-ad18-3835f06e73d6": SubResource("Resource_q887j"),
+"12e9a2de-7895-493e-9c9f-ee2326348691": SubResource("Resource_ifu6p"),
+"1b21d1b6-fe0d-478b-97bc-2b88bd3ba7ee": SubResource("Resource_2h6fn"),
+"2bd578a8-78fd-406a-88c2-1244791320e7": SubResource("Resource_f23ak"),
+"2cde760d-3a4d-4ea7-b180-61ab7c1e8149": SubResource("Resource_mjjib"),
+"336a8877-bb7d-4cfc-bbc7-22237e46abe6": SubResource("Resource_f12lm"),
+"396cfb23-bfd7-4ee7-953c-7ed80ff64bdf": SubResource("Resource_ikhtc"),
+"4df6fa06-ce10-4de0-ad90-9221088a6cc1": SubResource("Resource_cgskn"),
+"4e1f192c-4798-4eaa-b14b-ff635991cb4a": SubResource("Resource_to6ug"),
+"5122a2a5-337a-4577-bbba-3c1f9480b1d2": SubResource("Resource_iwgok"),
+"58d54d9d-6cc3-41d5-b40c-bbb1de0eb60d": SubResource("Resource_p0cos"),
+"5bed0926-99d7-4ec1-946e-7eef42957342": SubResource("Resource_julkt"),
+"5d235469-b3a8-4b5d-ba48-9a8fc9b6abea": SubResource("Resource_cjclm"),
+"6121de34-667f-4ca7-8a08-a711e50cbdc6": SubResource("Resource_iptk8"),
+"61e32036-9d2a-4d69-950b-741c6f327cfd": SubResource("Resource_odust"),
+"67a7c8ef-a92c-4219-9a0f-b9f1dc9bce44": SubResource("Resource_2wy22"),
+"698d80d8-d578-41c9-91d6-8fc23f56c52c": SubResource("Resource_w2s4j"),
+"6fd67f94-3b80-4cb7-a721-c89386e034e3": SubResource("Resource_3axck"),
+"6fffab05-140f-4253-9648-ff6b980f7439": SubResource("Resource_hmib7"),
+"70b3505a-93ae-4d9e-a1c9-deec05d86f8d": SubResource("Resource_4m2mt"),
+"70e4bfd8-ba70-4300-8add-98d4e92ef574": SubResource("Resource_a5e3o"),
+"7115da7c-4b45-40ad-93e7-482a26dda38d": SubResource("Resource_xd5ls"),
+"7b2484b1-de98-49f8-8a24-5a846be5e001": SubResource("Resource_w4v8l"),
+"84fc74ad-bd11-440b-b4c2-a1dd44274d68": SubResource("Resource_ahxc6"),
+"8e7467fa-37ce-4f15-9724-52ce003d40a0": SubResource("Resource_sr868"),
+"8f449c7f-2e90-4567-910a-9a6b7e5fd66d": SubResource("Resource_6dka6"),
+"935e39d5-e875-4e65-bd2b-279419ff2202": SubResource("Resource_4w1d5"),
+"9c931793-0734-4744-84d7-9afc15cccc1a": SubResource("Resource_56msh"),
+"a3a272c8-a325-4723-9f2a-7139f57199bb": SubResource("Resource_3ndle"),
+"accfed13-4c26-4089-8630-5c45042298d5": SubResource("Resource_ik86i"),
+"b69f3361-2d83-4d8c-9c49-7a9d8a64f643": SubResource("Resource_i7cl3"),
+"b7ba7b30-24c0-4a06-bf73-1a32e7af0daa": SubResource("Resource_gbso7"),
+"b89a1a4a-f9cf-4050-b959-61278999c0ca": SubResource("Resource_5i73n"),
+"bef45993-3636-41bc-8ee5-8f709c5ff9ab": SubResource("Resource_vi88o"),
+"bf5a845a-a3e3-4bc1-aa64-7de9faf0261c": SubResource("Resource_g8fuy"),
+"ca530e27-a195-4a57-9884-7e2d6a421b2c": SubResource("Resource_v0k5w"),
+"d0260c27-341c-4006-87dd-f2f46a047b9c": SubResource("Resource_kk3qx"),
+"d332030b-4343-4cc1-a930-d37fe420ab0d": SubResource("Resource_6wbji"),
+"d33d75c7-abc9-4a6e-9e5b-30fd5ea05297": SubResource("Resource_vxfgi"),
+"d58290a2-f6ef-4da6-9104-7b4bcc3d737d": SubResource("Resource_bxaqt"),
+"d6460557-8b5c-4e81-83c7-38787a362240": SubResource("Resource_1884x"),
+"e2c15abc-2456-4ed4-bf58-84b991b0bade": SubResource("Resource_k4umr"),
+"fc67c1f2-5fd3-4cfc-b2a1-d64d8a6f91f7": SubResource("Resource_62syn"),
+"ffb63efa-5fb9-4a14-a3b1-22f80dc724fc": SubResource("Resource_avh5d")
+}
+connections = Array[ExtResource("5")]([SubResource("Resource_5yyif"), SubResource("Resource_1nptn"), SubResource("Resource_r0ys0"), SubResource("Resource_0b3qc"), SubResource("Resource_2ddwu"), SubResource("Resource_n263i"), SubResource("Resource_bi87d"), SubResource("Resource_bjssk"), SubResource("Resource_k1yxo"), SubResource("Resource_rt6gw"), SubResource("Resource_edyyo"), SubResource("Resource_gndr6"), SubResource("Resource_7y15p"), SubResource("Resource_nx68m"), SubResource("Resource_vb24l"), SubResource("Resource_iy202"), SubResource("Resource_upemt"), SubResource("Resource_w7qog"), SubResource("Resource_p4vya"), SubResource("Resource_o4pfb"), SubResource("Resource_6dn6j"), SubResource("Resource_krvcb"), SubResource("Resource_31vm4"), SubResource("Resource_0qbab"), SubResource("Resource_crxrt"), SubResource("Resource_0n3ce"), SubResource("Resource_lf4vy"), SubResource("Resource_v2v5k"), SubResource("Resource_5y63w"), SubResource("Resource_4qc5n"), SubResource("Resource_y3ret"), SubResource("Resource_7thjh"), SubResource("Resource_f1gwi"), SubResource("Resource_lc1ei"), SubResource("Resource_ed6ue"), SubResource("Resource_cdh1n"), SubResource("Resource_j45ca"), SubResource("Resource_jmqgj"), SubResource("Resource_tmsm4"), SubResource("Resource_xghsb"), SubResource("Resource_xjrmx"), SubResource("Resource_74kjn")])
+frames = Array[ExtResource("6")]([])
+inputs = Array[String]([])
+outputs = Array[String](["value"])
+tabs = Array[Dictionary]([])
+main_tab = {
+"offset": Vector2(272.76337, 154.73425),
+"zoom": 0.37565723
+}
+
+[sub_resource type="Resource" id="Resource_u3sju"]
+script = ExtResource("17")
+subgraph_name = "decode_value"
+logic_graph = SubResource("Resource_svs2l")
+
+[sub_resource type="Resource" id="Resource_s23rn"]
+script = ExtResource("7")
+id = "6ad272a9-9710-4835-a7d6-45e577f2cec2"
+type = "5c9745cb-3ced-4209-9fc2-9afd6a2b9fba"
+properties = {
+"inputs": Array[Dictionary]([]),
+"subgraph": SubResource("Resource_u3sju")
+}
+position = Vector2(2580, 2060)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_bity1"]
+script = ExtResource("16")
+target_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+expected_kind = &"screen"
+
+[sub_resource type="Resource" id="Resource_2pgqv"]
+script = ExtResource("16")
+target_id = &"4fe30322-59e6-468a-b6e6-986b1869f361"
+expected_kind = &"instrument"
+
+[sub_resource type="Resource" id="Resource_pw7iu"]
+script = ExtResource("7")
+id = "9496fdaf-3ddf-48fc-8055-47a9b9d9dd4b"
+type = "b98a814f-27e1-45c6-87df-6fe4688eb51a"
+properties = {
+"instrument": SubResource("Resource_2pgqv"),
+"screen": SubResource("Resource_bity1"),
+"value": 0
+}
+position = Vector2(3180, 2060)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_0oxqw"]
+script = ExtResource("7")
+id = "e2466e2b-1514-4aca-b043-7b2a9c0c0758"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(3260, 720)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_74h5m"]
+script = ExtResource("7")
+id = "87a2bdbf-8c6d-4f79-93bd-8183339dcd8a"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(3980, 720)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_w1v3c"]
+script = ExtResource("16")
+target_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+expected_kind = &"screen"
+
+[sub_resource type="Resource" id="Resource_ph3uf"]
+script = ExtResource("16")
+target_id = &"5941a16f-e73b-4fbf-bf77-298342823d0f"
+expected_kind = &"instrument"
+
+[sub_resource type="Resource" id="Resource_stbtw"]
+script = ExtResource("7")
+id = "22230357-1e6d-4840-9be2-adedd47f5fb4"
+type = "b98a814f-27e1-45c6-87df-6fe4688eb51a"
+properties = {
+"instrument": SubResource("Resource_ph3uf"),
+"screen": SubResource("Resource_w1v3c"),
+"value": 0
+}
+position = Vector2(4420, 420)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_al4lv"]
+script = ExtResource("7")
+id = "2844a07d-d629-4c06-a696-e63494a1149d"
+type = "3fcab087-5e70-4d3f-8505-93631e535d51"
+properties = {
+"value": 12345
+}
+position = Vector2(1480, 800)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_pigou"]
+script = ExtResource("7")
+id = "91a10230-dfc7-48a5-a4d7-05d8af550ed0"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 3
+}
+position = Vector2(3440, 2360)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_s1g3a"]
+script = ExtResource("16")
+target_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+expected_kind = &"screen"
+
+[sub_resource type="Resource" id="Resource_60eyw"]
+script = ExtResource("16")
+target_id = &"399cee7b-1a31-4271-84e2-dc7aa40d6d65"
+expected_kind = &"instrument"
+
+[sub_resource type="Resource" id="Resource_hoo1v"]
+script = ExtResource("7")
+id = "499b4ca7-2937-4179-969c-5a9b0825fe18"
+type = "b98a814f-27e1-45c6-87df-6fe4688eb51a"
+properties = {
+"instrument": SubResource("Resource_60eyw"),
+"screen": SubResource("Resource_s1g3a"),
+"value": 0
+}
+position = Vector2(3900, 2060)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_2lwfg"]
+script = ExtResource("7")
+id = "c66a2c8f-bb6b-4011-a84c-619e7baa4adc"
+type = "4aa4a8dc-4609-46ea-8476-ccb5af5459fd"
+properties = {
+"index": 0,
+"variable": 4
+}
+position = Vector2(4160, 2360)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_dysq8"]
+script = ExtResource("16")
+target_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+expected_kind = &"screen"
+
+[sub_resource type="Resource" id="Resource_piosk"]
+script = ExtResource("16")
+target_id = &"70341474-154d-486a-9ee1-004fa4f3aa1a"
+expected_kind = &"instrument"
+
+[sub_resource type="Resource" id="Resource_bij2o"]
+script = ExtResource("7")
+id = "42dba89d-5947-4433-9d95-d85a04332c24"
+type = "b98a814f-27e1-45c6-87df-6fe4688eb51a"
+properties = {
+"instrument": SubResource("Resource_piosk"),
+"screen": SubResource("Resource_dysq8"),
+"value": 0
+}
+position = Vector2(4600, 2060)
+node_size = Vector2(0, 0)
+tab = 0
+
+[sub_resource type="Resource" id="Resource_oe7tb"]
+script = ExtResource("8")
+graph_name = "Graph"
+graph_description = ""
+variables = Array[ExtResource("9")]([])
+nodes = {
+"0f671928-7ab2-4e04-a99c-9c080e24f830": SubResource("Resource_2alwt"),
+"14f07d57-6115-4a71-ac55-63375a11f5c1": SubResource("Resource_moj3j"),
+"19c8a040-405d-481a-9e3d-46df42ce2739": SubResource("Resource_35k5q"),
+"22230357-1e6d-4840-9be2-adedd47f5fb4": SubResource("Resource_stbtw"),
+"2844a07d-d629-4c06-a696-e63494a1149d": SubResource("Resource_al4lv"),
+"2b8cd102-b563-4b80-9e0e-9ff046082e27": SubResource("Resource_bwprr"),
+"42dba89d-5947-4433-9d95-d85a04332c24": SubResource("Resource_bij2o"),
+"499b4ca7-2937-4179-969c-5a9b0825fe18": SubResource("Resource_hoo1v"),
+"4b0beb4f-b261-40f1-8de4-2f0d4114c14d": SubResource("Resource_tlkmu"),
+"542c7709-12cd-40c3-9d3d-5c9ebd550204": SubResource("Resource_qohh2"),
+"5fecde27-d3c0-44da-b11f-583c91f91ba0": SubResource("Resource_bvaqp"),
+"6ad272a9-9710-4835-a7d6-45e577f2cec2": SubResource("Resource_s23rn"),
+"84d7d914-7afc-4877-918f-fe0457ecf660": SubResource("Resource_iw7ke"),
+"87a2bdbf-8c6d-4f79-93bd-8183339dcd8a": SubResource("Resource_74h5m"),
+"91a10230-dfc7-48a5-a4d7-05d8af550ed0": SubResource("Resource_pigou"),
+"9496fdaf-3ddf-48fc-8055-47a9b9d9dd4b": SubResource("Resource_pw7iu"),
+"a05a2184-6716-4d60-baa4-d62262c4614b": SubResource("Resource_81485"),
+"c66a2c8f-bb6b-4011-a84c-619e7baa4adc": SubResource("Resource_2lwfg"),
+"d5db9b5b-97ca-4655-ac17-36ccacc07f27": SubResource("Resource_0sfun"),
+"e2466e2b-1514-4aca-b043-7b2a9c0c0758": SubResource("Resource_0oxqw"),
+"f4da86a0-adf9-49f7-a584-4d37cdc1f34b": SubResource("Resource_754g7")
+}
+connections = Array[ExtResource("5")]([SubResource("Resource_nfeqk"), SubResource("Resource_0n3qs"), SubResource("Resource_caeho"), SubResource("Resource_d4yws"), SubResource("Resource_svpo2"), SubResource("Resource_insjx"), SubResource("Resource_itn1c"), SubResource("Resource_dipbx"), SubResource("Resource_x48a4"), SubResource("Resource_j3lw8"), SubResource("Resource_6vmoa"), SubResource("Resource_rwnvj"), SubResource("Resource_u0pic"), SubResource("Resource_elaoy"), SubResource("Resource_202x8"), SubResource("Resource_r35g2"), SubResource("Resource_t7cp8"), SubResource("Resource_v0ssn"), SubResource("Resource_7qicq"), SubResource("Resource_hgy4t"), SubResource("Resource_ohrsm"), SubResource("Resource_gyjy1"), SubResource("Resource_fkri4"), SubResource("Resource_qpkxi")])
+frames = Array[ExtResource("6")]([])
+inputs = Array[String]([])
+outputs = Array[String]([])
+tabs = Array[Dictionary]([])
+main_tab = {
+"offset": Vector2(-111.829834, -159.10526),
+"zoom": 0.19277152
+}
+metadata/_custom_type_script = "uid://cx1khln4eb0rb"
+
+[sub_resource type="Resource" id="Resource_rknvu"]
+script = ExtResource("10")
+declaration = SubResource("Resource_oe7tb")
+variable_definitions = Dictionary[ExtResource("9"), ExtResource("11")]({})
+temporary_variables = Array[ExtResource("11")]([])
+metadata/_custom_type_script = "uid://d3sgme8tcrsmy"
+
+[sub_resource type="Resource" id="Resource_3rjlj"]
+script = ExtResource("19")
+map_name = "unnamed"
+cells = {}
+attrs = {}
+brushes = {}
+brushes_list = Array[ExtResource("18")]([])
+metadata/_custom_type_script = "uid://bstlhmjgmke7a"
+
+[sub_resource type="Resource" id="Resource_f4ul4"]
+script = ExtResource("14")
+screen_name = "Default"
+is_game_screen = false
+window_position = Vector2i(0, 0)
+instruments = Array[ExtResource("15")]([SubResource("Resource_50tma"), SubResource("Resource_mmrrh"), SubResource("Resource_bd2q4"), SubResource("Resource_1raxq"), SubResource("Resource_0lufo"), SubResource("Resource_ybvn0"), SubResource("Resource_71rfm"), SubResource("Resource_1moqn"), SubResource("Resource_ddvk3"), SubResource("Resource_qtt3f")])
+screen_logic = SubResource("Resource_oe7tb")
+background_colour = -1
+ink_colour = -1
+properties = {}
+var_array = []
+def_var_array = []
+logic_definition = SubResource("Resource_rknvu")
+map = SubResource("Resource_3rjlj")
+data_id = &"0821ac24-e422-432d-8a2a-32e69913c3a8"
+
+[sub_resource type="Resource" id="Resource_2eind"]
+script = ExtResource("21")
+type = 1
+frames = 20
+frame_length = 50
+pitch = 2000
+pitch_slide = -50
+duty = 128
+duty_slide = 0
+noise_pitch = 100
+noise_pitch_slide = 0
+
+[sub_resource type="Resource" id="Resource_h5due"]
+script = ExtResource("22")
+fx_name = "Fire"
+blocks = Array[ExtResource("21")]([SubResource("Resource_2eind")])
+
+[sub_resource type="Resource" id="Resource_wnpwt"]
+script = ExtResource("23")
+sheet_name = "Main"
+num_sprites = 0
+num_layers = 2
+sprite_width = 16
+sprite_height = 16
+num_pixels_per_sprite = 256
+sprite_data = []
+sprite_properties = Array[Dictionary]([])
+
+[sub_resource type="Resource" id="Resource_qm1oa"]
+script = ExtResource("23")
+sheet_name = ""
+num_sprites = 0
+num_layers = 1
+sprite_width = 8
+sprite_height = 8
+num_pixels_per_sprite = 64
+sprite_data = []
+sprite_properties = Array[Dictionary]([])
+
+[resource]
+script = ExtResource("20")
+major_version = -1
+minor_version = -1
+build_version = -1
+window = Rect2i(0, 0, 256, 192)
+format_version_string = "0.1"
+sprite_sheets = Array[ExtResource("23")]([SubResource("Resource_wnpwt")])
+tile_sheet = SubResource("Resource_qm1oa")
+objects = Array[ExtResource("12")]([])
+graph_resource = SubResource("Resource_hvkwg")
+logic_definition = SubResource("Resource_qkdcm")
+global_variables = []
+rooms = Array[ExtResource("13")]([])
+game_map = SubResource("Resource_r3ltg")
+screens = Array[ExtResource("14")]([SubResource("Resource_f4ul4")])
+initial_screen = 0
+text_data = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F"]
+brushes = Array[ExtResource("1")]([])
+sounds = {
+"beep_fx": [SubResource("Resource_h5due")]
+}
+images = {}
+breakpoints = {}
+properties = {}
+max_dynamic_objects = 0
+subgraphs = Array[ExtResource("17")]([SubResource("Resource_dr55n"), SubResource("Resource_u3sju")])
+controller_keycodes = Array[int]([512, 256, 1281, 1280, 1792])
+max_animated_tiles = 10
+throttle = 50
+max_tracked_intersections = 10
